@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-26T20:45+00:00",
+ "updated": "2026-12-26T21:05+00:00",
  "unit_pct": 1,
  "summary": {
-  "picks": 145,
+  "picks": 146,
   "valued": 136,
   "clv": 1.2,
   "pm": 0.9,
@@ -23,7 +23,7 @@
  "groups": [
   {
    "name": "NBA props",
-   "picks": 84,
+   "picks": 85,
    "valued": 80,
    "clv": 1.5,
    "pm": 1.0,
@@ -251,6 +251,27 @@
   1.19
  ],
  "picks": [
+  {
+   "id": "7b501",
+   "sport": "NBA",
+   "kind": "prop",
+   "bet": "Andrew Nembhard Over 7.5 assists",
+   "matchup": "Indiana Pacers at Utah Jazz",
+   "book": "DraftKings",
+   "price": "-139",
+   "fair": 1.69,
+   "close": null,
+   "edge": 1.6,
+   "sources": "BetOnline, Pinnacle",
+   "units": 0.55,
+   "start": "Dec 26, 5:10 PM ET",
+   "start_utc": "2026-12-26T22:10:00+00:00",
+   "picked_utc": "2026-12-26T21:00:03.659811+00:00",
+   "clv": null,
+   "result": "OPEN",
+   "units_won": null,
+   "note": "Stats do NOT agree: we project 8.2 assists in 32 minutes (recent average 8.0 in 32), 55% to go over.\nInjuries: Utah Jazz: injury report not in yet. Indiana Pacers: injury report not in yet."
+  },
   {
    "id": "79c04",
    "sport": "NFL",
