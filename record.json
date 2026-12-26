@@ -1,23 +1,23 @@
 {
- "updated": "2026-12-26T21:25+00:00",
+ "updated": "2026-12-26T21:45+00:00",
  "unit_pct": 1,
  "summary": {
   "picks": 148,
-  "valued": 136,
+  "valued": 137,
   "clv": 1.2,
   "pm": 0.9,
-  "beat_close": 100,
+  "beat_close": 101,
   "wins": 78,
   "losses": 60,
   "pushes": 0,
   "units": 1.8,
   "risked": 80.3,
-  "clv_exact": 1.1934,
-  "pm_exact": 0.9049
+  "clv_exact": 1.2051,
+  "pm_exact": 0.8985
  },
  "verdict": {
   "state": "IN PROGRESS",
-  "n": 136,
+  "n": 137,
   "target": 150
  },
  "groups": [
@@ -54,17 +54,17 @@
   {
    "name": "NFL props",
    "picks": 19,
-   "valued": 15,
-   "clv": 0.8,
-   "pm": 1.4,
-   "beat_close": 11,
+   "valued": 16,
+   "clv": 1.0,
+   "pm": 1.3,
+   "beat_close": 12,
    "wins": 11,
    "losses": 7,
    "pushes": 0,
    "units": 2.0,
    "risked": 9.0,
-   "clv_exact": 0.8333,
-   "pm_exact": 1.3741
+   "clv_exact": 0.9563,
+   "pm_exact": 1.3087
   },
   {
    "name": "NBA games",
@@ -248,7 +248,8 @@
   1.22,
   1.24,
   1.21,
-  1.19
+  1.19,
+  1.21
  ],
  "picks": [
   {
@@ -270,7 +271,9 @@
    "clv": null,
    "result": "OPEN",
    "units_won": null,
-   "note": "Stats do NOT agree: we project 5.6 assists in 30 minutes (recent average 6.0 in 29), 47% to go over.\nInjuries: Orlando Magic: injury report not in yet. Toronto Raptors: Scottie Barnes out; Jakob Poeltl, Jamison Battle questionable."
+   "note": "Stats do NOT agree: we project 5.6 assists in 30 minutes (recent average 6.0 in 29), 47% to go over.\nInjuries: Orlando Magic: injury report not in yet. Toronto Raptors: Scottie Barnes out; Jakob Poeltl, Jamison Battle questionable.",
+   "post": "2136936367280013793",
+   "posted_utc": "2026-12-26T21:25:06+00:00"
   },
   {
    "id": "f2e03",
@@ -291,7 +294,9 @@
    "clv": null,
    "result": "OPEN",
    "units_won": null,
-   "note": "Stats do NOT agree: we project 5.2 rebounds in 33 minutes (recent average 5.6 in 33), 41% to go over.\nInjuries: Orlando Magic: injury report not in yet. Toronto Raptors: Scottie Barnes out; Jakob Poeltl, Jamison Battle questionable."
+   "note": "Stats do NOT agree: we project 5.2 rebounds in 33 minutes (recent average 5.6 in 33), 41% to go over.\nInjuries: Orlando Magic: injury report not in yet. Toronto Raptors: Scottie Barnes out; Jakob Poeltl, Jamison Battle questionable.",
+   "post": "2136936367280013793",
+   "posted_utc": "2026-12-26T21:25:06+00:00"
   },
   {
    "id": "7b501",
@@ -325,14 +330,14 @@
    "book": "BetMGM",
    "price": "+130",
    "fair": 2.27,
-   "close": null,
+   "close": 2.24,
    "edge": 1.5,
    "sources": "BetOnline, Pinnacle",
    "units": 0.3,
    "start": "Dec 26, 4:30 PM ET",
    "start_utc": "2026-12-26T21:30:00+00:00",
    "picked_utc": "2026-12-26T20:20:03.645360+00:00",
-   "clv": null,
+   "clv": 2.8,
    "result": "OPEN",
    "units_won": null,
    "note": "",
