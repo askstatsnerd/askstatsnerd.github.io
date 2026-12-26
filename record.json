@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-26T22:05+00:00",
+ "updated": "2026-12-26T22:25+00:00",
  "unit_pct": 1,
  "summary": {
-  "picks": 150,
-  "valued": 137,
+  "picks": 152,
+  "valued": 138,
   "clv": 1.2,
   "pm": 0.9,
   "beat_close": 101,
@@ -12,19 +12,19 @@
   "pushes": 0,
   "units": 1.8,
   "risked": 80.3,
-  "clv_exact": 1.2051,
-  "pm_exact": 0.8985
+  "clv_exact": 1.1964,
+  "pm_exact": 0.8922
  },
  "verdict": {
   "state": "IN PROGRESS",
-  "n": 137,
+  "n": 138,
   "target": 150
  },
  "groups": [
   {
    "name": "NBA props",
-   "picks": 88,
-   "valued": 80,
+   "picks": 90,
+   "valued": 81,
    "clv": 1.5,
    "pm": 1.0,
    "beat_close": 58,
@@ -33,8 +33,8 @@
    "pushes": 0,
    "units": -0.8,
    "risked": 45.9,
-   "clv_exact": 1.4888,
-   "pm_exact": 1.0246
+   "clv_exact": 1.4704,
+   "pm_exact": 1.0125
   },
   {
    "name": "NCAAM games",
@@ -249,9 +249,52 @@
   1.24,
   1.21,
   1.19,
-  1.21
+  1.21,
+  1.2
  ],
  "picks": [
+  {
+   "id": "6bb37",
+   "sport": "NBA",
+   "kind": "prop",
+   "bet": "Nic Claxton Under 6.5 rebounds",
+   "matchup": "Detroit Pistons at Chicago Bulls",
+   "book": "BetMGM",
+   "price": "-120",
+   "fair": 1.78,
+   "close": null,
+   "edge": 2.8,
+   "sources": "BetOnline, Pinnacle",
+   "units": 0.85,
+   "start": "Dec 26, 8:10 PM ET",
+   "start_utc": "2026-12-27T01:10:00+00:00",
+   "picked_utc": "2026-12-26T22:20:03.648967+00:00",
+   "clv": null,
+   "result": "OPEN",
+   "units_won": null,
+   "note": "Stats agree: we project 5.4 rebounds in 22 minutes (recent average 5.5 in 22), 68% to go under.\nInjuries: Chicago Bulls: Jalen Smith, Patrick Williams out. Detroit Pistons: injury report not in yet."
+  },
+  {
+   "id": "d5fb6",
+   "sport": "NBA",
+   "kind": "prop",
+   "bet": "Matas Buzelis Under 5.5 rebounds",
+   "matchup": "Detroit Pistons at Chicago Bulls",
+   "book": "BetMGM",
+   "price": "-141",
+   "fair": 1.68,
+   "close": null,
+   "edge": 2.1,
+   "sources": "BetOnline, Pinnacle",
+   "units": 0.75,
+   "start": "Dec 26, 8:10 PM ET",
+   "start_utc": "2026-12-27T01:10:00+00:00",
+   "picked_utc": "2026-12-26T22:20:03.648967+00:00",
+   "clv": null,
+   "result": "OPEN",
+   "units_won": null,
+   "note": "Stats agree: we project 4.6 rebounds in 26 minutes (recent average 4.7 in 28), 67% to go under.\nInjuries: Chicago Bulls: Jalen Smith, Patrick Williams out. Detroit Pistons: injury report not in yet."
+  },
   {
    "id": "89410",
    "sport": "NFL",
@@ -271,7 +314,9 @@
    "clv": null,
    "result": "OPEN",
    "units_won": null,
-   "note": ""
+   "note": "",
+   "post": "2136946434104578162",
+   "posted_utc": "2026-12-26T22:05:07+00:00"
   },
   {
    "id": "e8b7c",
@@ -292,7 +337,9 @@
    "clv": null,
    "result": "OPEN",
    "units_won": null,
-   "note": "Stats do NOT agree: we project 13.6 points in 32 minutes (recent average 15.0 in 33), 39% to go over.\nInjuries: Brooklyn Nets: injury report not in yet. New Orleans Pelicans: Julian Reese out."
+   "note": "Stats do NOT agree: we project 13.6 points in 32 minutes (recent average 15.0 in 33), 39% to go over.\nInjuries: Brooklyn Nets: injury report not in yet. New Orleans Pelicans: Julian Reese out.",
+   "post": "2136946434104578162",
+   "posted_utc": "2026-12-26T22:05:07+00:00"
   },
   {
    "id": "16a8e",
@@ -349,14 +396,14 @@
    "book": "DraftKings",
    "price": "-139",
    "fair": 1.69,
-   "close": null,
+   "close": 1.72,
    "edge": 1.6,
    "sources": "BetOnline, Pinnacle",
    "units": 0.55,
    "start": "Dec 26, 5:10 PM ET",
    "start_utc": "2026-12-26T22:10:00+00:00",
    "picked_utc": "2026-12-26T21:00:03.659811+00:00",
-   "clv": null,
+   "clv": 0.0,
    "result": "OPEN",
    "units_won": null,
    "note": "Stats do NOT agree: we project 8.2 assists in 32 minutes (recent average 8.0 in 32), 55% to go over.\nInjuries: Utah Jazz: injury report not in yet. Indiana Pacers: injury report not in yet.",
