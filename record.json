@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-26T21:05+00:00",
+ "updated": "2026-12-26T21:25+00:00",
  "unit_pct": 1,
  "summary": {
-  "picks": 146,
+  "picks": 148,
   "valued": 136,
   "clv": 1.2,
   "pm": 0.9,
@@ -23,7 +23,7 @@
  "groups": [
   {
    "name": "NBA props",
-   "picks": 85,
+   "picks": 87,
    "valued": 80,
    "clv": 1.5,
    "pm": 1.0,
@@ -252,6 +252,48 @@
  ],
  "picks": [
   {
+   "id": "16a8e",
+   "sport": "NBA",
+   "kind": "prop",
+   "bet": "Jalen Suggs Over 5.5 assists",
+   "matchup": "Toronto Raptors at Orlando Magic",
+   "book": "BetMGM",
+   "price": "-111",
+   "fair": 1.86,
+   "close": null,
+   "edge": 2.2,
+   "sources": "BetOnline, Pinnacle",
+   "units": 0.6,
+   "start": "Dec 26, 7:10 PM ET",
+   "start_utc": "2026-12-27T00:10:00+00:00",
+   "picked_utc": "2026-12-26T21:20:03.649711+00:00",
+   "clv": null,
+   "result": "OPEN",
+   "units_won": null,
+   "note": "Stats do NOT agree: we project 5.6 assists in 30 minutes (recent average 6.0 in 29), 47% to go over.\nInjuries: Orlando Magic: injury report not in yet. Toronto Raptors: Scottie Barnes out; Jakob Poeltl, Jamison Battle questionable."
+  },
+  {
+   "id": "f2e03",
+   "sport": "NBA",
+   "kind": "prop",
+   "bet": "R.J. Barrett Over 5.5 rebounds",
+   "matchup": "Toronto Raptors at Orlando Magic",
+   "book": "BetMGM",
+   "price": "+115",
+   "fair": 2.11,
+   "close": null,
+   "edge": 1.7,
+   "sources": "BetOnline, Pinnacle",
+   "units": 0.35,
+   "start": "Dec 26, 7:10 PM ET",
+   "start_utc": "2026-12-27T00:10:00+00:00",
+   "picked_utc": "2026-12-26T21:20:03.649711+00:00",
+   "clv": null,
+   "result": "OPEN",
+   "units_won": null,
+   "note": "Stats do NOT agree: we project 5.2 rebounds in 33 minutes (recent average 5.6 in 33), 41% to go over.\nInjuries: Orlando Magic: injury report not in yet. Toronto Raptors: Scottie Barnes out; Jakob Poeltl, Jamison Battle questionable."
+  },
+  {
    "id": "7b501",
    "sport": "NBA",
    "kind": "prop",
@@ -270,7 +312,9 @@
    "clv": null,
    "result": "OPEN",
    "units_won": null,
-   "note": "Stats do NOT agree: we project 8.2 assists in 32 minutes (recent average 8.0 in 32), 55% to go over.\nInjuries: Utah Jazz: injury report not in yet. Indiana Pacers: injury report not in yet."
+   "note": "Stats do NOT agree: we project 8.2 assists in 32 minutes (recent average 8.0 in 32), 55% to go over.\nInjuries: Utah Jazz: injury report not in yet. Indiana Pacers: injury report not in yet.",
+   "post": "2136931332882133128",
+   "posted_utc": "2026-12-26T21:05:06+00:00"
   },
   {
    "id": "79c04",
