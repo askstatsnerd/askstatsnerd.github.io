@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-26T20:25+00:00",
+ "updated": "2026-12-26T20:45+00:00",
  "unit_pct": 1,
  "summary": {
   "picks": 145,
-  "valued": 135,
+  "valued": 136,
   "clv": 1.2,
   "pm": 0.9,
   "beat_close": 100,
@@ -12,19 +12,19 @@
   "pushes": 0,
   "units": 1.8,
   "risked": 80.3,
-  "clv_exact": 1.2141,
-  "pm_exact": 0.9106
+  "clv_exact": 1.1934,
+  "pm_exact": 0.9049
  },
  "verdict": {
   "state": "IN PROGRESS",
-  "n": 135,
+  "n": 136,
   "target": 150
  },
  "groups": [
   {
    "name": "NBA props",
    "picks": 84,
-   "valued": 79,
+   "valued": 80,
    "clv": 1.5,
    "pm": 1.0,
    "beat_close": 58,
@@ -33,8 +33,8 @@
    "pushes": 0,
    "units": -0.8,
    "risked": 45.9,
-   "clv_exact": 1.5278,
-   "pm_exact": 1.0346
+   "clv_exact": 1.4888,
+   "pm_exact": 1.0246
   },
   {
    "name": "NCAAM games",
@@ -247,7 +247,8 @@
   1.22,
   1.22,
   1.24,
-  1.21
+  1.21,
+  1.19
  ],
  "picks": [
   {
@@ -269,7 +270,9 @@
    "clv": null,
    "result": "OPEN",
    "units_won": null,
-   "note": ""
+   "note": "",
+   "post": "2136921268486041876",
+   "posted_utc": "2026-12-26T20:25:07+00:00"
   },
   {
    "id": "ae502",
@@ -290,7 +293,9 @@
    "clv": null,
    "result": "OPEN",
    "units_won": null,
-   "note": "Stats agree: we project 6.0 rebounds in 20 minutes (recent average 6.8 in 22), 61% to go under.\nInjuries: Brooklyn Nets: injury report not in yet. New Orleans Pelicans: Julian Reese out."
+   "note": "Stats agree: we project 6.0 rebounds in 20 minutes (recent average 6.8 in 22), 61% to go under.\nInjuries: Brooklyn Nets: injury report not in yet. New Orleans Pelicans: Julian Reese out.",
+   "post": "2136921268486041876",
+   "posted_utc": "2026-12-26T20:25:07+00:00"
   },
   {
    "id": "ebb12",
@@ -301,14 +306,14 @@
    "book": "BetMGM",
    "price": "+105",
    "fair": 2.02,
-   "close": null,
+   "close": 2.08,
    "edge": 1.5,
    "sources": "BetOnline, Pinnacle",
    "units": 0.35,
    "start": "Dec 26, 3:40 PM ET",
    "start_utc": "2026-12-26T20:40:00+00:00",
    "picked_utc": "2026-12-26T19:40:03.643070+00:00",
-   "clv": null,
+   "clv": -1.6,
    "result": "OPEN",
    "units_won": null,
    "note": "Stats do NOT agree: we project 8.2 points in 26 minutes (recent average 6.1 in 20), 40% to go over.\nInjuries: Atlanta Hawks: injury report not in yet. Charlotte Hornets: injury report not in yet.",
