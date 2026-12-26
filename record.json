@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-26T21:45+00:00",
+ "updated": "2026-12-26T22:05+00:00",
  "unit_pct": 1,
  "summary": {
-  "picks": 148,
+  "picks": 150,
   "valued": 137,
   "clv": 1.2,
   "pm": 0.9,
@@ -23,7 +23,7 @@
  "groups": [
   {
    "name": "NBA props",
-   "picks": 87,
+   "picks": 88,
    "valued": 80,
    "clv": 1.5,
    "pm": 1.0,
@@ -53,7 +53,7 @@
   },
   {
    "name": "NFL props",
-   "picks": 19,
+   "picks": 20,
    "valued": 16,
    "clv": 1.0,
    "pm": 1.3,
@@ -252,6 +252,48 @@
   1.21
  ],
  "picks": [
+  {
+   "id": "89410",
+   "sport": "NFL",
+   "kind": "prop",
+   "bet": "T.J. Hockenson Over 4.5 receptions",
+   "matchup": "Washington Commanders at Minnesota Vikings",
+   "book": "BetMGM",
+   "price": "-115",
+   "fair": 1.84,
+   "close": null,
+   "edge": 1.8,
+   "sources": "BetOnline, Pinnacle",
+   "units": 0.55,
+   "start": "Dec 26, 8:00 PM ET",
+   "start_utc": "2026-12-27T01:00:00+00:00",
+   "picked_utc": "2026-12-26T22:00:03.630629+00:00",
+   "clv": null,
+   "result": "OPEN",
+   "units_won": null,
+   "note": ""
+  },
+  {
+   "id": "e8b7c",
+   "sport": "NBA",
+   "kind": "prop",
+   "bet": "Jeremiah Fears Over 14.5 points",
+   "matchup": "New Orleans Pelicans at Brooklyn Nets",
+   "book": "FanDuel",
+   "price": "-102",
+   "fair": 1.96,
+   "close": null,
+   "edge": 1.2,
+   "sources": "BetOnline, Pinnacle",
+   "units": 0.3,
+   "start": "Dec 26, 6:10 PM ET",
+   "start_utc": "2026-12-26T23:10:00+00:00",
+   "picked_utc": "2026-12-26T22:00:03.630629+00:00",
+   "clv": null,
+   "result": "OPEN",
+   "units_won": null,
+   "note": "Stats do NOT agree: we project 13.6 points in 32 minutes (recent average 15.0 in 33), 39% to go over.\nInjuries: Brooklyn Nets: injury report not in yet. New Orleans Pelicans: Julian Reese out."
+  },
   {
    "id": "16a8e",
    "sport": "NBA",
