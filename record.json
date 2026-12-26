@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-26T20:05+00:00",
+ "updated": "2026-12-26T20:25+00:00",
  "unit_pct": 1,
  "summary": {
-  "picks": 143,
+  "picks": 145,
   "valued": 135,
   "clv": 1.2,
   "pm": 0.9,
@@ -23,7 +23,7 @@
  "groups": [
   {
    "name": "NBA props",
-   "picks": 83,
+   "picks": 84,
    "valued": 79,
    "clv": 1.5,
    "pm": 1.0,
@@ -53,7 +53,7 @@
   },
   {
    "name": "NFL props",
-   "picks": 18,
+   "picks": 19,
    "valued": 15,
    "clv": 0.8,
    "pm": 1.4,
@@ -250,6 +250,48 @@
   1.21
  ],
  "picks": [
+  {
+   "id": "79c04",
+   "sport": "NFL",
+   "kind": "prop",
+   "bet": "Jonathan Taylor Over 3.5 receptions",
+   "matchup": "Cincinnati Bengals at Indianapolis Colts",
+   "book": "BetMGM",
+   "price": "+130",
+   "fair": 2.27,
+   "close": null,
+   "edge": 1.5,
+   "sources": "BetOnline, Pinnacle",
+   "units": 0.3,
+   "start": "Dec 26, 4:30 PM ET",
+   "start_utc": "2026-12-26T21:30:00+00:00",
+   "picked_utc": "2026-12-26T20:20:03.645360+00:00",
+   "clv": null,
+   "result": "OPEN",
+   "units_won": null,
+   "note": ""
+  },
+  {
+   "id": "ae502",
+   "sport": "NBA",
+   "kind": "prop",
+   "bet": "Derik Queen Under 6.5 rebounds",
+   "matchup": "New Orleans Pelicans at Brooklyn Nets",
+   "book": "DraftKings",
+   "price": "-143",
+   "fair": 1.68,
+   "close": null,
+   "edge": 1.1,
+   "sources": "BetOnline, Pinnacle",
+   "units": 0.4,
+   "start": "Dec 26, 6:10 PM ET",
+   "start_utc": "2026-12-26T23:10:00+00:00",
+   "picked_utc": "2026-12-26T20:20:03.645360+00:00",
+   "clv": null,
+   "result": "OPEN",
+   "units_won": null,
+   "note": "Stats agree: we project 6.0 rebounds in 20 minutes (recent average 6.8 in 22), 61% to go under.\nInjuries: Brooklyn Nets: injury report not in yet. New Orleans Pelicans: Julian Reese out."
+  },
   {
    "id": "ebb12",
    "sport": "NBA",
