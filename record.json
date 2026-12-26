@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-26T19:25+00:00",
+ "updated": "2026-12-26T19:45+00:00",
  "unit_pct": 1,
  "summary": {
-  "picks": 142,
+  "picks": 143,
   "valued": 135,
   "clv": 1.2,
   "pm": 0.9,
@@ -23,7 +23,7 @@
  "groups": [
   {
    "name": "NBA props",
-   "picks": 82,
+   "picks": 83,
    "valued": 79,
    "clv": 1.5,
    "pm": 1.0,
@@ -250,6 +250,27 @@
   1.21
  ],
  "picks": [
+  {
+   "id": "ebb12",
+   "sport": "NBA",
+   "kind": "prop",
+   "bet": "Ryan Kalkbrenner Over 8.5 points",
+   "matchup": "Charlotte Hornets at Atlanta Hawks",
+   "book": "BetMGM",
+   "price": "+105",
+   "fair": 2.02,
+   "close": null,
+   "edge": 1.5,
+   "sources": "BetOnline, Pinnacle",
+   "units": 0.35,
+   "start": "Dec 26, 3:40 PM ET",
+   "start_utc": "2026-12-26T20:40:00+00:00",
+   "picked_utc": "2026-12-26T19:40:03.643070+00:00",
+   "clv": null,
+   "result": "OPEN",
+   "units_won": null,
+   "note": "Stats do NOT agree: we project 8.2 points in 26 minutes (recent average 6.1 in 20), 40% to go over.\nInjuries: Atlanta Hawks: injury report not in yet. Charlotte Hornets: injury report not in yet."
+  },
   {
    "id": "f7612",
    "sport": "NFL",
