@@ -1,40 +1,40 @@
 {
- "updated": "2026-12-26T23:05+00:00",
+ "updated": "2026-12-26T23:25+00:00",
  "unit_pct": 1,
  "summary": {
   "picks": 153,
-  "valued": 138,
+  "valued": 140,
   "clv": 1.2,
   "pm": 0.9,
-  "beat_close": 101,
+  "beat_close": 102,
   "wins": 78,
   "losses": 61,
   "pushes": 0,
   "units": 1.5,
   "risked": 80.7,
-  "clv_exact": 1.1964,
-  "pm_exact": 0.8922
+  "clv_exact": 1.1693,
+  "pm_exact": 0.8847
  },
  "verdict": {
   "state": "IN PROGRESS",
-  "n": 138,
+  "n": 140,
   "target": 150
  },
  "groups": [
   {
    "name": "NBA props",
    "picks": 91,
-   "valued": 81,
-   "clv": 1.5,
+   "valued": 83,
+   "clv": 1.4,
    "pm": 1.0,
-   "beat_close": 58,
+   "beat_close": 59,
    "wins": 43,
    "losses": 38,
    "pushes": 0,
    "units": -1.1,
    "risked": 46.2,
-   "clv_exact": 1.4704,
-   "pm_exact": 1.0125
+   "clv_exact": 1.4181,
+   "pm_exact": 1.0021
   },
   {
    "name": "NCAAM games",
@@ -250,7 +250,9 @@
   1.21,
   1.19,
   1.21,
-  1.2
+  1.22,
+  1.21,
+  1.17
  ],
  "picks": [
   {
@@ -272,7 +274,9 @@
    "clv": null,
    "result": "OPEN",
    "units_won": null,
-   "note": "Stats do NOT agree: we project 7.9 rebounds in 30 minutes (recent average 7.9 in 30), 51% to go over.\nInjuries: Orlando Magic: injury report not in yet. Toronto Raptors: Scottie Barnes, Jamison Battle out; Jakob Poeltl questionable."
+   "note": "Stats do NOT agree: we project 7.9 rebounds in 30 minutes (recent average 7.9 in 30), 51% to go over.\nInjuries: Orlando Magic: injury report not in yet. Toronto Raptors: Scottie Barnes, Jamison Battle out; Jakob Poeltl questionable.",
+   "post": "2136961533762572334",
+   "posted_utc": "2026-12-26T23:05:07+00:00"
   },
   {
    "id": "6bb37",
@@ -352,14 +356,14 @@
    "book": "FanDuel",
    "price": "-102",
    "fair": 1.96,
-   "close": null,
+   "close": 2.09,
    "edge": 1.2,
    "sources": "BetOnline, Pinnacle",
    "units": 0.3,
    "start": "Dec 26, 6:10 PM ET",
    "start_utc": "2026-12-26T23:10:00+00:00",
    "picked_utc": "2026-12-26T22:00:03.630629+00:00",
-   "clv": null,
+   "clv": -5.1,
    "result": "OPEN",
    "units_won": null,
    "note": "Stats do NOT agree: we project 13.6 points in 32 minutes (recent average 15.0 in 33), 39% to go over.\nInjuries: Brooklyn Nets: injury report not in yet. New Orleans Pelicans: Julian Reese out.",
@@ -467,14 +471,14 @@
    "book": "DraftKings",
    "price": "-143",
    "fair": 1.68,
-   "close": null,
+   "close": 1.64,
    "edge": 1.1,
    "sources": "BetOnline, Pinnacle",
    "units": 0.4,
    "start": "Dec 26, 6:10 PM ET",
    "start_utc": "2026-12-26T23:10:00+00:00",
    "picked_utc": "2026-12-26T20:20:03.645360+00:00",
-   "clv": null,
+   "clv": 3.7,
    "result": "OPEN",
    "units_won": null,
    "note": "Stats agree: we project 6.0 rebounds in 20 minutes (recent average 6.8 in 22), 61% to go under.\nInjuries: Brooklyn Nets: injury report not in yet. New Orleans Pelicans: Julian Reese out.",
