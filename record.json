@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-26T22:45+00:00",
+ "updated": "2026-12-26T23:05+00:00",
  "unit_pct": 1,
  "summary": {
-  "picks": 152,
+  "picks": 153,
   "valued": 138,
   "clv": 1.2,
   "pm": 0.9,
   "beat_close": 101,
   "wins": 78,
-  "losses": 60,
+  "losses": 61,
   "pushes": 0,
-  "units": 1.8,
-  "risked": 80.3,
+  "units": 1.5,
+  "risked": 80.7,
   "clv_exact": 1.1964,
   "pm_exact": 0.8922
  },
@@ -23,16 +23,16 @@
  "groups": [
   {
    "name": "NBA props",
-   "picks": 90,
+   "picks": 91,
    "valued": 81,
    "clv": 1.5,
    "pm": 1.0,
    "beat_close": 58,
    "wins": 43,
-   "losses": 37,
+   "losses": 38,
    "pushes": 0,
-   "units": -0.8,
-   "risked": 45.9,
+   "units": -1.1,
+   "risked": 46.2,
    "clv_exact": 1.4704,
    "pm_exact": 1.0125
   },
@@ -253,6 +253,27 @@
   1.2
  ],
  "picks": [
+  {
+   "id": "0e804",
+   "sport": "NBA",
+   "kind": "prop",
+   "bet": "Wendell Carter Jr Over 7.5 rebounds",
+   "matchup": "Toronto Raptors at Orlando Magic",
+   "book": "DraftKings",
+   "price": "-119",
+   "fair": 1.79,
+   "close": null,
+   "edge": 2.6,
+   "sources": "BetOnline, Pinnacle",
+   "units": 0.8,
+   "start": "Dec 26, 7:10 PM ET",
+   "start_utc": "2026-12-27T00:10:00+00:00",
+   "picked_utc": "2026-12-26T23:00:02.915577+00:00",
+   "clv": null,
+   "result": "OPEN",
+   "units_won": null,
+   "note": "Stats do NOT agree: we project 7.9 rebounds in 30 minutes (recent average 7.9 in 30), 51% to go over.\nInjuries: Orlando Magic: injury report not in yet. Toronto Raptors: Scottie Barnes, Jamison Battle out; Jakob Poeltl questionable."
+  },
   {
    "id": "6bb37",
    "sport": "NBA",
@@ -477,8 +498,8 @@
    "start_utc": "2026-12-26T20:40:00+00:00",
    "picked_utc": "2026-12-26T19:40:03.643070+00:00",
    "clv": -1.6,
-   "result": "OPEN",
-   "units_won": null,
+   "result": "LOSS",
+   "units_won": -0.35,
    "note": "Stats do NOT agree: we project 8.2 points in 26 minutes (recent average 6.1 in 20), 40% to go over.\nInjuries: Atlanta Hawks: injury report not in yet. Charlotte Hornets: injury report not in yet.",
    "post": "2136911200956948599",
    "posted_utc": "2026-12-26T19:45:06+00:00"
