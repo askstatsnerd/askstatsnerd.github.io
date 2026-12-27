@@ -3,29 +3,28 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>TIDBITS picks</title>
+<title>TIDBITS: send your slip, we'll do the homework</title>
 <meta name="google-site-verification" content="sJ0tslZQye6o3CH1Szp3uozeJvrN2NiGaFcLQE57V2Q" />
 <link rel="icon" type="image/png" href="favicon.png">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://tidbitsbets.github.io/">
-<meta property="og:title" content="TIDBITS: picks graded on the closing line">
-<meta property="og:description" content="We don't sell locks. We find bad prices. Free picks logged before the game, every loss stays up.">
+<meta property="og:title" content="TIDBITS: send your slip, we'll do the homework">
+<meta property="og:description" content="Reply on X with your NBA or NFL player props. Get a free card with real stats for and against every leg. We post our own picks too, and every loss stays up.">
 <meta property="og:image" content="https://tidbitsbets.github.io/og.png">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@tidbitsbets">
-<meta name="claude:search" content="TIDBITS is a sports betting picks website that only bets when a retail sportsbook pays more than the sharp market's fair price. It shows an illustrated bet ticket, how the price rule works, a live track record with value versus the closing line, and a lab of tested ideas that failed. Sky blue and white sports-report style, like a transparent handicapper or betting-model scorecard.">
-<meta name="description" content="Free sports betting picks, only when BetMGM, FanDuel or DraftKings pays more than a bet is worth. Every pick logged before the game, every loss stays up.">
+<meta name="claude:search" content="TIDBITS is a free bet slip research service. People reply on X with NBA or NFL player props and get a retro ticket card with real stats for and against each leg. The page shows a sample card, how to send a slip, and the site's own picks with a live track record graded against the closing line. Sky blue, orange and cream 1970s arena ticket style.">
+<meta name="description" content="Send us your bet slip and get a free card with real stats for and against every leg: NBA and NFL player props. Plus our own picks, logged before the game, with every loss left up.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bowlby+One&family=Outfit:wght@500;600;800;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;
---bg:light-dark(#ffffff,#0b1726);--ink:light-dark(#10223a,#e8f1fa);--mute:light-dark(#4a5d75,#9fb3c8);
---sky:light-dark(#4fb3e8,#123a5c);--skyink:light-dark(#0b2440,#eaf6ff);--pale:light-dark(#eaf5fc,#102236);
---line:light-dark(#d5e4ef,#1f3650);--org:#ff7a1a;--orgink:light-dark(#b84d00,#ff9a4d);--paper:light-dark(#ffffff,#16283d);
---win:light-dark(#0f6e3c,#5fd39a);--loss:light-dark(#b0322a,#ff8a80)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root{color-scheme:light;
+--bg:#fffdf6;--ink:#10223a;--mute:#4a5d75;
+--sky:#5bbcec;--skyink:#0b2440;--pale:#eaf5fc;
+--line:#d5e4ef;--org:#ff7a1a;--orgink:#b84d00;--paper:#ffffff;
+--win:#0f6e3c;--loss:#b0322a}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:72px;scroll-behavior:smooth}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
@@ -40,13 +39,13 @@ a{color:inherit}
 .scroll{overflow-x:auto}
 
 /* nav */
-nav{position:sticky;top:0;z-index:5;background:var(--sky);color:var(--skyink);border-bottom:1px solid color-mix(in srgb,var(--skyink) 15%,transparent)}
+nav{position:sticky;top:0;z-index:5;background:var(--ink);color:#fff;border-bottom:1px solid color-mix(in srgb,var(--skyink) 15%,transparent)}
 nav .wrap{display:flex;align-items:center;gap:20px;padding:10px max(5vw,16px);flex-wrap:wrap}
 .logo{text-decoration:none;display:flex;align-items:center;line-height:0}
 .logo i{display:inline-block;width:14px;height:14px;border-radius:50%;background:var(--org)}
 nav .links{display:flex;gap:4px;margin-left:auto;flex-wrap:wrap}
 nav .links a{text-decoration:none;font-weight:500;padding:10px 12px;border-radius:8px;min-height:44px;display:inline-flex;align-items:center}
-nav .links a:hover,nav .links a:focus-visible{background:color-mix(in srgb,var(--skyink) 12%,transparent);outline:none}
+nav .links a:hover,nav .links a:focus-visible{background:#ffffff22;outline:none}
 
 /* hero */
 .hero{background:var(--sky);color:var(--skyink)}
@@ -88,9 +87,7 @@ nav .links a:hover,nav .links a:focus-visible{background:color-mix(in srgb,var(-
 .steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin-top:28px;border-top:3px solid var(--ink)}
 .step{padding:22px 24px 8px 0}
 .step+.step{padding-left:24px;border-left:1px solid var(--line)}
-.step .n{font:800 52px/1 Outfit,sans-serif;color:var(--sky)}
-:root[data-theme=dark] .step .n{color:#4fb3e8}
-@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .step .n{color:#4fb3e8}}
+.step .n{font:400 46px/1 'Bowlby One',Impact,sans-serif;color:var(--org)}
 .step p{color:var(--mute)}
 .clv{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(20px,4vw,56px);margin-top:44px;background:var(--pale);border-radius:20px;padding:clamp(20px,3vw,36px)}
 .move{display:grid;gap:10px;align-self:center}
@@ -169,7 +166,13 @@ footer p{max-width:none;margin:0 0 .6em}
 }
 @media (max-width:600px){.figs{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.socials{grid-template-columns:minmax(0,1fr)}
  table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 12px;padding-inline-start:calc(8em + 12px);text-align:start}.stack td.r{text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}}
-/* slip cards: the new retro look, ahead of the full redesign */
+/* retro look (Dec 27, 2026) */
+h1,h2{font-family:'Bowlby One',Impact,sans-serif;font-weight:400;text-wrap:balance}
+.verdict,.panel,.clv,.ticket,.socials a{border:3px solid var(--ink)}
+.scroll{border:3px solid var(--ink);border-radius:16px}table{border-radius:0}
+.btn{border-radius:8px;border-width:3px}
+.send .eg{background:#fff;border:3px solid var(--ink);border-radius:14px;padding:18px 22px;margin-top:28px;max-width:560px}
+.send .eg p{margin:0 0 6px;color:var(--mute);font-size:15px}.send .eg b{display:block;font-size:19px;line-height:1.5}
 .slip{background:repeating-conic-gradient(from 0deg at 76% 55%,#5bbcec 0 9deg,#7accf2 9deg 18deg);color:#10223a;border-bottom:4px solid #10223a}
 .slip .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,400px);gap:clamp(28px,5vw,72px);align-items:center}
 .slip h1{font:400 clamp(34px,5.4vw,62px)/1.06 'Bowlby One',Impact,sans-serif;margin:0 0 18px;text-wrap:balance}
@@ -186,23 +189,34 @@ footer p{max-width:none;margin:0 0 .6em}
 
 <nav aria-label="Main"><div class="wrap">
  <a class="logo" href="#top" aria-label="TIDBITS, back to top"><svg xmlns='http://www.w3.org/2000/svg' width='120' height='51' viewBox='0 0 120.0 50.9' role='img' aria-label='TIDBITS'><defs><mask id='tk1'><rect x='0.0' y='0.0' width='120' height='48' rx='5.28' fill='#fff'/><circle cx='0.0' cy='30.72' r='4.08' fill='#000'/><circle cx='120.0' cy='30.72' r='4.08' fill='#000'/></mask></defs><g transform='rotate(0.0 60.0 25.44)'><g transform='translate(0 2.88)'><rect x='0.0' y='0.0' width='120' height='48' fill='#10223a' mask='url(#tk1)'/></g><g mask='url(#tk1)'><rect x='0.0' y='0.0' width='120' height='48' fill='#fff'/><rect x='0.0' y='30.72' width='120' height='17.28' fill='#ff7a1a'/></g><line x1='5.712' y1='30.72' x2='114.288' y2='30.72' stroke='#10223a' stroke-width='1.5' stroke-dasharray='2.4 1.9'/><text x='60.0' y='22.6176' text-anchor='middle' font-family='Outfit,sans-serif' font-weight='900' font-size='20.2' fill='#10223a' textLength='96.0' lengthAdjust='spacingAndGlyphs'>TIDBITS</text><text x='60.0' y='41.6064' text-anchor='middle' font-family='Inter,sans-serif' font-weight='700' font-size='6.2' fill='#fff' textLength='84.0' lengthAdjust='spacing'>RECEIPTS INCLUDED</text></g></svg></a>
- <div class="links"><a href="#how">How it works</a><a href="#record">Record</a><a href="#lab">The lab</a><a href="learn/">Learn</a><a href="#follow">Follow</a></div>
+ <div class="links"><a href="#send">Send a slip</a><a href="#ours">Our picks</a><a href="#record">Record</a><a href="learn/">Learn</a><a href="#follow">Follow</a></div>
 </div></nav>
 
 <section class="slip band" id="top"><div class="wrap">
  <div>
   <h1>Send your slip. We'll do the homework.</h1>
-  <p>Reply to us on X with your NBA or NFL player props before the game. You get a card with real stats for and against each leg. It's free, and we do as many as we can get to.</p>
+  <p>Reply to our pinned post on X with your NBA or NFL player props. You get a free card with real stats for and against each leg.</p>
   <a class="btn" href="https://x.com/tidbitsbets" rel="noopener">Send a slip on X</a>
-  <p class="fine">Points, rebounds, assists, catches, and rushing or receiving yards for now. It's research, not a promise it hits.</p>
+  <p class="fine">It's research, not a promise it hits. <a href="#send">How it works</a></p>
  </div>
  <a href="slip-card.png"><img src="slip-card.png" width="1080" height="1350" alt="Sample card from December 26 for a 3-leg parlay: Cooper Flagg over 29.5 points, Josh Giddey over 7.5 assists and Jordan Addison over 49.5 receiving yards, with stats for and against."></a>
 </div></section>
 
-<header class="hero band"><div class="wrap">
+<section class="send band" id="send"><div class="wrap">
+ <h2>How to send a slip</h2>
+ <div class="steps">
+  <div class="step"><div class="n">1</div><h3>Type out your legs</h3><p>Reply to our pinned post on X. Put each leg on its own line: player, over or under, the number, and the stat. Up to 8 legs. A screenshot is fine too, but typed is faster.</p></div>
+  <div class="step"><div class="n">2</div><h3>Send it on game day</h3><p>Any time that day, at least an hour before the game. We need that day's player odds to finish a card, and we get those about 3 hours before each game.</p></div>
+  <div class="step"><div class="n">3</div><h3>Watch your replies</h3><p>We look up every leg, then a real person replies with your card. We're small, so we can't promise every one, but we get to as many as we can before game time.</p></div>
+ </div>
+ <div class="eg"><p>Your reply can look like this:</p><b>Garland under 6.5 assists</b><b>Flagg 25+ points</b><b>Addison over 49.5 receiving yards</b></div>
+ <p style="margin:18px 0 0"><b>What we can look up now:</b> NBA points, rebounds and assists. NFL catches, rushing yards and receiving yards. No touchdowns, threes, passing yards or team bets yet.</p>
+</div></section>
+
+<header class="hero band" id="ours"><div class="wrap">
  <div>
-  <h2>We don't sell locks. We find bad prices.</h2>
-  <p class="lede">Free picks, only when BetMGM, FanDuel or DraftKings pays more than a bet is really worth. We check every price against the sharpest books in the world. Every pick is logged before the game, and every loss stays up.</p>
+  <h2>We post our own picks too</h2>
+  <p class="lede">They're free, and separate from your slip card. We only make one when BetMGM, FanDuel or DraftKings pays more than a bet is really worth. Every pick is logged before the game, and every loss stays up.</p>
   <div class="figs">
    <div class="fig key"><b id="f-clv">–</b><span>how far the line moved our way, on average</span></div>
    <div class="fig"><b id="f-n">–</b><span id="f-nl">picks graded so far, of 150 for the verdict</span></div>
@@ -226,8 +240,8 @@ footer p{max-width:none;margin:0 0 .6em}
 </div></header>
 
 <section class="band" id="how"><div class="wrap">
- <h2>One rule, tested before it ever went live</h2>
- <p class="lede">The sharpest books take big bets from professionals and move fast, so their prices are the best estimate of the truth. Retail books are slower. When they lag, we take the price.</p>
+ <h2>How we make our own picks</h2>
+ <p class="lede">One rule, tested before it went live. The sharpest books take big bets from professionals and move fast, so their prices are the best estimate of the truth. Retail books are slower. When they lag, we take the price.</p>
  <div class="steps">
   <div class="step"><div class="n">1</div><h3>Find the fair price</h3><p>Take Pinnacle, the betting exchanges and BetOnline. Strip out their margin. At least two must quote the exact same line, and the fair price is their average.</p></div>
   <div class="step"><div class="n">2</div><h3>Compare the retail books</h3><p>Check BetMGM, FanDuel and DraftKings on game lines and player props. A pick exists only when one of them pays 1% to 6% more than fair. Bigger gaps are almost always a stale quote, so we skip them.</p></div>
@@ -280,28 +294,16 @@ footer p{max-width:none;margin:0 0 .6em}
  <p class="lesson">Stats models can predict games well and still lose money, because the line already knows it. <b>The money is in the price, not the prediction.</b></p>
 </div></section>
 
-<section class="band" id="price-check"><div class="wrap" style="max-width:720px">
- <h2>Price Check: is your bet a good price?</h2>
- <p class="lede">Tuesday, Thursday and Saturday evenings, we open Price Check on X.
- Reply to the post with an NBA prop you're thinking about: player, over or under, line and price.</p>
- <div class="ex" style="border:1px solid #1d3a5e;border-radius:14px;padding:16px 20px;margin:18px 0">
-  <p style="margin:0 0 8px;opacity:.75">You: "Garland under 6.5 assists -106 on DraftKings"</p>
-  <p style="margin:0">Us: "The sharp books make it about -110 (52%). At -106 that's a good price, about +1.6%."</p>
- </div>
- <p>Same math as every pick we post: the sharp books' prices with their cut removed. Free, points, rebounds and
- assists. It tells you what a bet is worth, not whether it'll win.</p>
-</div></section>
-
 <section class="band" id="learn"><div class="wrap">
  <h2>Learn the math</h2>
- <p class="lede">Short, plain guides to the ideas behind every pick. <a href="learn/" style="color:#ff9a4d">All nine guides</a></p>
+ <p class="lede">Short, plain guides to how betting odds really work. <a href="learn/" style="color:var(--orgink)">All nine guides</a></p>
  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px;margin-top:18px">
-  <a href="learn/how-to-read-betting-odds.html" style="display:block;border:1px solid #1d3a5e;border-radius:14px;padding:16px 18px;text-decoration:none;color:inherit"><b style="display:block;font:800 20px Outfit,sans-serif;margin-bottom:4px">How to read betting odds</b><span style="opacity:.75">What -150 and +200 really mean</span></a>
-  <a href="learn/line-shopping.html" style="display:block;border:1px solid #1d3a5e;border-radius:14px;padding:16px 18px;text-decoration:none;color:inherit"><b style="display:block;font:800 20px Outfit,sans-serif;margin-bottom:4px">Line shopping</b><span style="opacity:.75">Same picks, 6 units apart, just from the price</span></a>
-  <a href="learn/closing-line-value.html" style="display:block;border:1px solid #1d3a5e;border-radius:14px;padding:16px 18px;text-decoration:none;color:inherit"><b style="display:block;font:800 20px Outfit,sans-serif;margin-bottom:4px">Did the line move your way?</b><span style="opacity:.75">The number we grade every bet on</span></a>
-  <a href="learn/why-parlays-lose.html" style="display:block;border:1px solid #1d3a5e;border-radius:14px;padding:16px 18px;text-decoration:none;color:inherit"><b style="display:block;font:800 20px Outfit,sans-serif;margin-bottom:4px">Why parlays lose</b><span style="opacity:.75">The book's cut on a 4-leg parlay: 17%</span></a>
-  <a href="learn/player-props-explained.html" style="display:block;border:1px solid #1d3a5e;border-radius:14px;padding:16px 18px;text-decoration:none;color:inherit"><b style="display:block;font:800 20px Outfit,sans-serif;margin-bottom:4px">Player props explained</b><span style="opacity:.75">Where the apps slip most often</span></a>
-  <a href="learn/odds-calculator.html" style="display:block;border:1px solid #1d3a5e;border-radius:14px;padding:16px 18px;text-decoration:none;color:inherit"><b style="display:block;font:800 20px Outfit,sans-serif;margin-bottom:4px">Free odds calculator</b><span style="opacity:.75">Check any price against the sharp books</span></a>
+  <a href="learn/how-to-read-betting-odds.html" style="display:block;border:2px solid var(--ink);border-radius:14px;padding:16px 18px;text-decoration:none;color:inherit"><b style="display:block;font:800 20px Outfit,sans-serif;margin-bottom:4px">How to read betting odds</b><span style="opacity:.75">What -150 and +200 really mean</span></a>
+  <a href="learn/line-shopping.html" style="display:block;border:2px solid var(--ink);border-radius:14px;padding:16px 18px;text-decoration:none;color:inherit"><b style="display:block;font:800 20px Outfit,sans-serif;margin-bottom:4px">Line shopping</b><span style="opacity:.75">Same picks, 6 units apart, just from the price</span></a>
+  <a href="learn/closing-line-value.html" style="display:block;border:2px solid var(--ink);border-radius:14px;padding:16px 18px;text-decoration:none;color:inherit"><b style="display:block;font:800 20px Outfit,sans-serif;margin-bottom:4px">Did the line move your way?</b><span style="opacity:.75">The number we grade every bet on</span></a>
+  <a href="learn/why-parlays-lose.html" style="display:block;border:2px solid var(--ink);border-radius:14px;padding:16px 18px;text-decoration:none;color:inherit"><b style="display:block;font:800 20px Outfit,sans-serif;margin-bottom:4px">Why parlays lose</b><span style="opacity:.75">The book's cut on a 4-leg parlay: 17%</span></a>
+  <a href="learn/player-props-explained.html" style="display:block;border:2px solid var(--ink);border-radius:14px;padding:16px 18px;text-decoration:none;color:inherit"><b style="display:block;font:800 20px Outfit,sans-serif;margin-bottom:4px">Player props explained</b><span style="opacity:.75">Where the apps slip most often</span></a>
+  <a href="learn/odds-calculator.html" style="display:block;border:2px solid var(--ink);border-radius:14px;padding:16px 18px;text-decoration:none;color:inherit"><b style="display:block;font:800 20px Outfit,sans-serif;margin-bottom:4px">Free odds calculator</b><span style="opacity:.75">Check any price against the sharp books</span></a>
  </div>
 </div></section>
 
@@ -309,7 +311,7 @@ footer p{max-width:none;margin:0 0 .6em}
  <h2>What we will never do</h2>
  <ul>
   <li><div><b>No pick when every price is fair</b><span>Some days there's nothing worth betting. We post that too.</span></div></li>
-  <li><div><b>No parlays, teasers or promos</b><span>Stacking bets multiplies the book's margin. Boosts aren't a system.</span></div></li>
+  <li><div><b>No pretending a parlay is safe</b><span>Play what you like, and we'll do the homework. Our own picks are single bets, because each leg adds to the book's cut.</span></div></li>
   <li><div><b>No deleting losses</b><span>The ledger is written by code and never edited by hand.</span></div></li>
   <li><div><b>No picks after the fact</b><span>Every pick is logged before start time with its price and book.</span></div></li>
   <li><div><b>No guarantees</b><span>Even a good price loses often. Bet only what you can lose.</span></div></li>
@@ -326,7 +328,7 @@ footer p{max-width:none;margin:0 0 .6em}
   style="display:flex;gap:10px;flex-wrap:wrap;margin-top:18px">
   <label for="bd-email" style="position:absolute;left:-9999px">Email</label>
   <input id="bd-email" type="email" name="email" required placeholder="you@example.com"
-   style="flex:1;min-width:220px;padding:14px 16px;border-radius:10px;border:2px solid #1d3a5e;background:#0b1726;color:#fff;font:inherit">
+   style="flex:1;min-width:220px;padding:14px 16px;border-radius:10px;border:3px solid var(--ink);background:#fff;color:var(--ink);font:inherit">
   <button class="btn main" type="submit" style="cursor:pointer;font:inherit;font-weight:700;border:0">Sign up</button>
  </form>
 </div></section>
@@ -334,8 +336,8 @@ footer p{max-width:none;margin:0 0 .6em}
 
 <section class="follow band" id="follow"><div class="wrap">
  <div>
-  <h2>Get the picks before tip-off</h2>
-  <p class="lede">Picks post as soon as a price qualifies, results every morning, and a full scorecard every Monday. NFL, college football, NBA and college basketball.</p>
+  <h2>Follow along on X</h2>
+  <p class="lede">Send a slip, see other people's cards, and get our own picks before the games. Results every morning, and a full scorecard every Monday.</p>
  </div>
  <div class="socials" id="socials"></div>
 </div></section>
@@ -351,7 +353,7 @@ footer p{max-width:none;margin:0 0 .6em}
 <script>
 {
 const SOCIAL=[
- {name:'X',handle:'@tidbitsbets',url:'https://x.com/tidbitsbets',what:'Picks before the games, results every morning, scorecard every Monday'},];
+ {name:'X',handle:'@tidbitsbets',url:'https://x.com/tidbitsbets',what:'Slip cards, our picks before the games, and every result'},];
 const LAB=[
  {big:'−3.1%',t:'NBA player model',p:'Beat plain averages at forecasting points, rebounds and assists. But its 296 bets lost 3.1% against the closing price.'},
  {big:'−0.01',t:'College hoops stats model',p:'6,703 unseen games. Its disagreement with the line predicted nothing (slope −0.01 ± 0.05).'},
