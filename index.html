@@ -182,6 +182,11 @@ h1,h2{font-family:'Bowlby One',Impact,sans-serif;font-weight:400;text-wrap:balan
 .slip img{display:block;width:100%;height:auto;clip-path:inset(4% 3.7% 2.9% 5% round 12px)}
 .hero h2{font-size:clamp(34px,5.2vw,54px)}
 @media (max-width:860px){.slip .wrap{grid-template-columns:minmax(0,1fr)}.slip img{max-width:400px}}
+.checks{background:var(--org)}.checks .wrap{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:center}
+.checks .nerd{border:4px solid var(--ink);border-radius:20px;overflow:hidden;box-shadow:8px 8px 0 var(--ink)}.checks .nerd svg{display:block;width:100%;height:auto}
+.checks .lede{color:var(--ink)}.checks dl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 32px;margin:22px 0 0}
+.checks dl div{border-top:3px dashed var(--ink);padding:12px 0 14px}.checks dt{font:600 20px/1.2 Outfit,sans-serif}.checks dd{margin:4px 0 0}
+@media (max-width:860px){.checks .wrap,.checks dl{grid-template-columns:minmax(0,1fr)}.checks .nerd{max-width:200px}}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
@@ -189,7 +194,7 @@ h1,h2{font-family:'Bowlby One',Impact,sans-serif;font-weight:400;text-wrap:balan
 
 <nav aria-label="Main"><div class="wrap">
  <a class="logo" href="#top" aria-label="TIDBITS, back to top"><svg xmlns='http://www.w3.org/2000/svg' width='120' height='51' viewBox='0 0 120.0 50.9' role='img' aria-label='TIDBITS'><defs><mask id='tk1'><rect x='0.0' y='0.0' width='120' height='48' rx='5.28' fill='#fff'/><circle cx='0.0' cy='30.72' r='4.08' fill='#000'/><circle cx='120.0' cy='30.72' r='4.08' fill='#000'/></mask></defs><g transform='rotate(0.0 60.0 25.44)'><g transform='translate(0 2.88)'><rect x='0.0' y='0.0' width='120' height='48' fill='#10223a' mask='url(#tk1)'/></g><g mask='url(#tk1)'><rect x='0.0' y='0.0' width='120' height='48' fill='#fff'/><rect x='0.0' y='30.72' width='120' height='17.28' fill='#ff7a1a'/></g><line x1='5.712' y1='30.72' x2='114.288' y2='30.72' stroke='#10223a' stroke-width='1.5' stroke-dasharray='2.4 1.9'/><text x='60.0' y='22.6176' text-anchor='middle' font-family='Outfit,sans-serif' font-weight='900' font-size='20.2' fill='#10223a' textLength='96.0' lengthAdjust='spacingAndGlyphs'>TIDBITS</text><text x='60.0' y='41.6064' text-anchor='middle' font-family='Inter,sans-serif' font-weight='700' font-size='6.2' fill='#fff' textLength='84.0' lengthAdjust='spacing'>RECEIPTS INCLUDED</text></g></svg></a>
- <div class="links"><a href="#send">Send a slip</a><a href="#ours">Our picks</a><a href="#record">Record</a><a href="learn/">Learn</a><a href="#follow">Follow</a></div>
+ <div class="links"><a href="#send">Send a slip</a><a href="#checks">What we check</a><a href="learn/">Learn</a><a href="record.html">Our record</a></div>
 </div></nav>
 
 <section class="slip band" id="top"><div class="wrap">
@@ -213,94 +218,44 @@ h1,h2{font-family:'Bowlby One',Impact,sans-serif;font-weight:400;text-wrap:balan
  <p style="margin:18px 0 0"><b>What we can look up now:</b> NBA points, rebounds and assists. NFL catches, rushing yards and receiving yards. No touchdowns, threes, passing yards or team bets yet.</p>
 </div></section>
 
-<header class="hero band" id="ours"><div class="wrap">
- <div>
-  <h2>We post our own picks too</h2>
-  <p class="lede">They're free, and separate from your slip card. We only make one when BetMGM, FanDuel or DraftKings pays more than a bet is really worth. Every pick is logged before the game, and every loss stays up.</p>
-  <div class="figs">
-   <div class="fig key"><b id="f-clv">–</b><span>how far the line moved our way, on average</span></div>
-   <div class="fig"><b id="f-n">–</b><span id="f-nl">picks graded so far, of 150 for the verdict</span></div>
-   <div class="fig"><b id="f-wl">–</b><span>win–loss (too much luck to judge a system on)</span></div>
-  </div>
-  <div class="cta"><a class="btn main" href="#record">See every pick</a><a class="btn" href="#how">How the rule works</a></div>
- </div>
- <div class="stage" aria-label="Example pick ticket">
-  <div class="ghost"></div>
-  <div class="ticket">
-   <div class="t-head"><div><span id="t-sport">NBA · player prop</span><strong id="t-bet">Zaccharie Risacher Over 10.5 points</strong></div><span class="tag" id="t-book">DraftKings</span></div>
-   <div class="prices">
-    <div class="price book"><small>Book paid</small><b id="t-price">−102</b></div>
-    <div class="price"><small>What it was worth</small><b id="t-fair">−104</b></div>
-   </div>
-   <div class="gap"><div class="bar"><i id="t-bar" style="width:18%"></i></div><p id="t-gap">Paid 1.1% more than it was worth.</p></div>
-   <div class="stamp">Line moved our way<span id="t-clv">+4.5%</span></div>
-  </div>
-  <p class="sample">A real pick from the record</p>
- </div>
-</div></header>
 
-<section class="band" id="how"><div class="wrap">
- <h2>How we make our own picks</h2>
- <p class="lede">One rule, tested before it went live. The sharpest books take big bets from professionals and move fast, so their prices are the best estimate of the truth. Retail books are slower. When they lag, we take the price.</p>
- <div class="steps">
-  <div class="step"><div class="n">1</div><h3>Find the fair price</h3><p>Take Pinnacle, the betting exchanges and BetOnline. Strip out their margin. At least two must quote the exact same line, and the fair price is their average.</p></div>
-  <div class="step"><div class="n">2</div><h3>Compare the retail books</h3><p>Check BetMGM, FanDuel and DraftKings on game lines and player props. A pick exists only when one of them pays 1% to 6% more than fair. Bigger gaps are almost always a stale quote, so we skip them.</p></div>
-  <div class="step"><div class="n">3</div><h3>Size it, log it, judge it</h3><p>Stakes follow a quarter-Kelly rule with a 5% cap. Each pick is logged before the game, then valued against the closing price and graded after the final.</p></div>
- </div>
- <div class="clv">
-  <div>
-   <h3>Why we care if the line moved our way, not just wins</h3>
-   <p>A 50-50 bet can win five in a row by luck. The line at game time (the closing price) is the market's final, best-informed number. If the line keeps moving your way after you bet, profit follows over time. If it keeps moving against you, no hot streak lasts.</p>
-   <p style="margin:0" id="h-verdict">So the verdict is set in advance: after 150 picks, the lines must have moved our way by more than luck can explain. Until then, we call it unproven.</p>
-  </div>
-  <div>
-   <div class="move" id="move" aria-label="How the market moved after a real pick">
-    <div><span>We bet at</span><span class="b o" style="width:100%"></span><em>−102</em></div>
-    <div><span>Worth then</span><span class="b" style="width:98%"></span><em>−104</em></div>
-    <div><span>Game time</span><span class="b" style="width:91%"></span><em>−112</em></div>
-   </div>
-   <p class="sub" id="m-cap" style="font-size:14px;color:var(--mute);margin:10px 0 0">Zaccharie Risacher Over 10.5 points (NBA). By tip-off the line had moved to −112: we got a number 4.5% better than where it ended. Bar length is the payout per dollar.</p>
-  </div>
- </div>
+
+
+
+<section class="checks band" id="checks"><div class="wrap">
+ <div class="nerd"><svg viewBox="0 0 400 400" role="img" aria-label="1970s statistician with thick glasses and a moustache" xmlns="http://www.w3.org/2000/svg"><defs><pattern id="ht" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><circle cx="4" cy="4" r="2.5" fill="#b5532a"/></pattern>
+<pattern id="hb" width="11" height="11" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><circle cx="5" cy="5" r="2.6" fill="#e25f08"/></pattern></defs>
+<rect width="400" height="400" fill="#ff7a1a"/><path d="M0 210L400 60V400H0Z" fill="url(#hb)"/>
+<path d="M48 400C50 330 110 306 168 298H232C290 306 350 330 352 400Z" fill="#fffdf6" stroke="#10223a" stroke-width="6"/>
+<path d="M168 240h64v62l-32 30-32-30z" fill="#e8b48c" stroke="#10223a" stroke-width="6"/><path d="M168 262q32 34 64 0v26q-32 26-64 0z" fill="url(#ht)"/>
+<path d="M166 296l34 36-30 26-26-50zM234 296l-34 36 30 26 26-50z" fill="#fffdf6" stroke="#10223a" stroke-width="6" stroke-linejoin="round"/>
+<path d="M190 334h20l8 66h-36z" fill="#5bbcec" stroke="#10223a" stroke-width="5"/><path d="M186 362l27-14M184 386l32-17" stroke="#10223a" stroke-width="5"/>
+<path d="M270 352h46v48h-46z" fill="#fff" stroke="#10223a" stroke-width="5"/><path d="M280 352v-20M293 352v-27M306 352v-18" stroke="#10223a" stroke-width="7"/><path d="M293 340v-14" stroke="#c92f1d" stroke-width="7"/>
+<ellipse cx="121" cy="194" rx="13" ry="21" fill="#e8b48c" stroke="#10223a" stroke-width="6"/><ellipse cx="279" cy="194" rx="13" ry="21" fill="#e8b48c" stroke="#10223a" stroke-width="6"/>
+<path d="M126 140C126 90 274 90 274 140L270 214C266 256 232 278 200 278S134 256 130 214Z" fill="#e8b48c" stroke="#10223a" stroke-width="6"/>
+<path d="M236 112C262 118 271 130 271 145L267 214C263 252 232 274 202 275 246 250 252 180 236 112Z" fill="url(#ht)"/>
+<path d="M117 214C96 110 130 48 214 48 290 50 306 112 283 214L268 212C270 170 268 146 254 124 214 134 166 122 154 96 150 120 136 134 133 160L132 212Z" fill="#5b2d17" stroke="#10223a" stroke-width="6" stroke-linejoin="round"/>
+<path d="M170 72q50-16 88 16M150 92q-16 20-18 44" fill="none" stroke="#a45a2c" stroke-width="6" stroke-linecap="round"/>
+<g stroke="#10223a" stroke-width="8"><rect x="138" y="160" width="54" height="44" rx="12" fill="#fff"/><rect x="208" y="160" width="54" height="44" rx="12" fill="#fff"/><path d="M192 176q8-7 16 0M138 172l-12-4M262 172l12-4" fill="none"/></g>
+<circle cx="169" cy="184" r="8" fill="#10223a"/><circle cx="238" cy="184" r="8" fill="#10223a"/><path d="M142 172h46M212 172h46" stroke="#10223a" stroke-width="5"/>
+<path d="M198 196q-10 22 4 24" fill="none" stroke="#10223a" stroke-width="5" stroke-linecap="round"/>
+<path d="M150 240C162 216 192 218 200 227 208 218 238 216 250 240 228 246 212 243 200 238 188 243 172 246 150 240Z" fill="#5b2d17" stroke="#10223a" stroke-width="5" stroke-linejoin="round"/><path d="M184 254q18 8 34-2" fill="none" stroke="#10223a" stroke-width="5" stroke-linecap="round"/></svg></div>
+ <div><h2>What the Stats Nerd checks</h2>
+ <p class="lede">You could look all this up yourself. He already did, for every leg, and he tells you the bad news too.</p>
+ <dl><div><dt>Who's hurt</dt><dd>If he's on the injury report, or a teammate who changes his numbers is out.</dd></div><div><dt>Playing time and touches</dt><dd>Minutes and shots, or carries and targets, going up or down lately.</dd></div><div><dt>The matchup</dt><dd>How much this opponent gives up of that exact stat.</dd></div><div><dt>How often he hits it</dt><dd>That exact number, over his last 10 games.</dd></div><div><dt>Home or away</dt><dd>If he's a different player on the road, we'll say so.</dd></div><div><dt>Line changes</dt><dd>If the books moved his number today, and which way.</dd></div></dl></div>
 </div></section>
 
-<section class="rec band" id="record"><div class="wrap">
- <div class="vhead">
-  <div>
-   <h2 id="r-title">The record</h2>
-   <p class="lede" style="margin:0">Every pick the system has made, straight from the ledger. Paper stakes, in units (1u = 1% of bankroll). Each pick's <b>receipt</b> links to the X post that announced it, so you can check it went out before the game. This site and our X account went live late afternoon on Dec 20, 2026. Picks on games before that were logged by our system before they started, but not posted publicly, so they have no receipt.</p>
-  </div>
-  <div class="verdict">
-   <div class="state" id="v-state">In progress</div>
-   <div class="track"><i id="v-bar" style="width:0"></i></div>
-   <p id="v-text">The verdict comes at 150 graded picks. To pass, the lines must move our way by more than luck can explain.</p>
-  </div>
- </div>
- <div class="grid2">
-  <div class="panel"><h3>How far the line moved our way, pick by pick</h3><p class="sub" id="c-sub">Running average across all valued picks</p><svg id="curve" role="img" aria-label="Running average of how far the line moved our way"></svg></div>
-  <div class="panel"><h3>By market</h3><p class="sub">How far the line moved our way, with number of picks</p><div class="grp" id="groups"></div></div>
- </div>
- <div class="filters" role="group" aria-label="Filter by sport" id="filters"></div>
- <div class="scroll"><table class="stack" id="picks"><thead><tr><th>Pick</th><th>Sport</th><th>Book</th><th class="r">Price</th><th class="r">Line moved</th><th class="r">Result</th></tr></thead><tbody></tbody></table></div>
- <button class="btn more" id="more" type="button" hidden style="background:var(--paper);color:var(--ink);border-color:var(--ink);cursor:pointer;font:inherit;font-weight:600">Show more</button>
- <p class="updated"><a href="ledger.csv" download style="color:var(--orgink);font-weight:600">Download every pick (CSV)</a> · open it in any spreadsheet and check our numbers yourself. · <a href="learn/odds-calculator.html" style="color:var(--orgink);font-weight:600">Check any price with our odds calculator</a></p>
- <p class="updated" id="updated"></p>
-</div></section>
-
-<section class="lab band" id="lab"><div class="wrap">
- <h2>The lab: what we tested and threw out</h2>
- <p class="lede">Most betting accounts show you their wins. Here are the ideas that failed our own tests, with the numbers. If an idea can't beat the market on data it hasn't seen, it doesn't send picks.</p>
- <div class="cards" id="cards"></div>
- <p class="lesson">Stats models can predict games well and still lose money, because the line already knows it. <b>The money is in the price, not the prediction.</b></p>
+<section class="send band" id="record"><div class="wrap">
+ <h2>We make picks too, and show the losses</h2>
+ <p class="lede">They're separate from your card, and they have their own page: every pick logged before the game, win or lose.</p>
+ <a class="btn main" href="record.html">See the full record</a>
 </div></section>
 
 <section class="band" id="learn"><div class="wrap">
  <h2>Learn the math</h2>
  <p class="lede">Short, plain guides to how betting odds really work. <a href="learn/" style="color:var(--orgink)">All nine guides</a></p>
- <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px;margin-top:18px">
+ <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-top:18px">
   <a href="learn/how-to-read-betting-odds.html" style="display:block;border:2px solid var(--ink);border-radius:14px;padding:16px 18px;text-decoration:none;color:inherit"><b style="display:block;font:800 20px Outfit,sans-serif;margin-bottom:4px">How to read betting odds</b><span style="opacity:.75">What -150 and +200 really mean</span></a>
-  <a href="learn/line-shopping.html" style="display:block;border:2px solid var(--ink);border-radius:14px;padding:16px 18px;text-decoration:none;color:inherit"><b style="display:block;font:800 20px Outfit,sans-serif;margin-bottom:4px">Line shopping</b><span style="opacity:.75">Same picks, 6 units apart, just from the price</span></a>
-  <a href="learn/closing-line-value.html" style="display:block;border:2px solid var(--ink);border-radius:14px;padding:16px 18px;text-decoration:none;color:inherit"><b style="display:block;font:800 20px Outfit,sans-serif;margin-bottom:4px">Did the line move your way?</b><span style="opacity:.75">The number we grade every bet on</span></a>
   <a href="learn/why-parlays-lose.html" style="display:block;border:2px solid var(--ink);border-radius:14px;padding:16px 18px;text-decoration:none;color:inherit"><b style="display:block;font:800 20px Outfit,sans-serif;margin-bottom:4px">Why parlays lose</b><span style="opacity:.75">The book's cut on a 4-leg parlay: 17%</span></a>
   <a href="learn/player-props-explained.html" style="display:block;border:2px solid var(--ink);border-radius:14px;padding:16px 18px;text-decoration:none;color:inherit"><b style="display:block;font:800 20px Outfit,sans-serif;margin-bottom:4px">Player props explained</b><span style="opacity:.75">Where the apps slip most often</span></a>
   <a href="learn/odds-calculator.html" style="display:block;border:2px solid var(--ink);border-radius:14px;padding:16px 18px;text-decoration:none;color:inherit"><b style="display:block;font:800 20px Outfit,sans-serif;margin-bottom:4px">Free odds calculator</b><span style="opacity:.75">Check any price against the sharp books</span></a>
@@ -310,34 +265,18 @@ h1,h2{font-family:'Bowlby One',Impact,sans-serif;font-weight:400;text-wrap:balan
 <section class="rules band"><div class="wrap">
  <h2>What we will never do</h2>
  <ul>
-  <li><div><b>No pick when every price is fair</b><span>Some days there's nothing worth betting. We post that too.</span></div></li>
   <li><div><b>No pretending a parlay is safe</b><span>Play what you like, and we'll do the homework. Our own picks are single bets, because each leg adds to the book's cut.</span></div></li>
   <li><div><b>No deleting losses</b><span>The ledger is written by code and never edited by hand.</span></div></li>
   <li><div><b>No picks after the fact</b><span>Every pick is logged before start time with its price and book.</span></div></li>
   <li><div><b>No guarantees</b><span>Even a good price loses often. Bet only what you can lose.</span></div></li>
-  <li><div><b>No moving the goalposts</b><span>The pass mark was set before the first live pick and stays put.</span></div></li>
  </ul>
 </div></section>
 
-<!-- newsletter -->
-<section class="band" id="email"><div class="wrap" style="max-width:720px">
- <h2 id="e-title">Get Verdict Day in your inbox</h2>
- <p class="lede" id="e-text">One email a week: the record, the best price we got, the worst loss. And the verdict the day it lands.
- Free. No promo codes, ever. Unsubscribe any time.</p>
- <form action="https://buttondown.com/api/emails/embed-subscribe/tidbits" method="post" target="_blank"
-  style="display:flex;gap:10px;flex-wrap:wrap;margin-top:18px">
-  <label for="bd-email" style="position:absolute;left:-9999px">Email</label>
-  <input id="bd-email" type="email" name="email" required placeholder="you@example.com"
-   style="flex:1;min-width:220px;padding:14px 16px;border-radius:10px;border:3px solid var(--ink);background:#fff;color:var(--ink);font:inherit">
-  <button class="btn main" type="submit" style="cursor:pointer;font:inherit;font-weight:700;border:0">Sign up</button>
- </form>
-</div></section>
-<!-- newsletter -->
 
 <section class="follow band" id="follow"><div class="wrap">
  <div>
   <h2>Follow along on X</h2>
-  <p class="lede">Send a slip, see other people's cards, and get our own picks before the games. Results every morning, and a full scorecard every Monday.</p>
+  <p class="lede">Send a slip, see other people's cards, and get the stats on the day's big props.</p>
  </div>
  <div class="socials" id="socials"></div>
 </div></section>
@@ -352,111 +291,10 @@ h1,h2{font-family:'Bowlby One',Impact,sans-serif;font-weight:400;text-wrap:balan
 
 <script>
 {
+if(['#picks','#how','#lab','#email','#ours'].includes(location.hash))location.replace('record.html'+location.hash);
 const SOCIAL=[
- {name:'X',handle:'@tidbitsbets',url:'https://x.com/tidbitsbets',what:'Slip cards, our picks before the games, and every result'},];
-const LAB=[
- {big:'−3.1%',t:'NBA player model',p:'Beat plain averages at forecasting points, rebounds and assists. But its 296 bets lost 3.1% against the closing price.'},
- {big:'−0.01',t:'College hoops stats model',p:'6,703 unseen games. Its disagreement with the line predicted nothing (slope −0.01 ± 0.05).'},
- {big:'6 / 148',t:'Hockey',p:'The price rule found only 6 picks in 148 games, below the pre-set mark. Dropped.'},
- {big:'~0%',t:'One sharp book alone',p:'Using BetOnline as the only fair price found no value. Averaging two or more sources did.'},
- {big:'−0.2%',t:'Guessing unquoted lines',p:'Pricing a line the sharp books don\'t quote, by shifting from a nearby one, lost value.'}];
-const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const $=id=>document.getElementById(id);
-const sgn=v=>(v>0?'+':v<0?'−':'')+Math.abs(v).toFixed(1);
-const am=d=>d>=2?'+'+Math.round((d-1)*100):'−'+Math.round(100/(d-1));
-
-$('socials').innerHTML=SOCIAL.map(s=>`<a href="${esc(s.url)}" rel="noopener"><b>${esc(s.name)} · ${esc(s.handle)}</b><span>${esc(s.what)}</span></a>`).join('');
-$('cards').innerHTML=LAB.map(c=>`<div class="card"><div class="big">${esc(c.big)}</div><h3>${esc(c.t)}</h3><p>${esc(c.p)}</p></div>`).join('');
-
-let all=[],sport='All',shown=25;
-const label={WIN:'Won',LOSS:'Lost',PUSH:'Push',VOID:'Void',OPEN:'Open'};
-function receipt(x){
- if(!x.post)return '';
- const m=Math.round((new Date(x.start_utc)-new Date(x.posted_utc))/60000);
- const lead=m>=60?`${Math.floor(m/60)}h ${m%60}m`:`${m}m`;
- return `<small><a class="rcpt" href="https://x.com/tidbitsbets/status/${encodeURIComponent(x.post)}" rel="noopener">Receipt: posted ${esc(lead)} before the start ↗</a></small>`;
-}
-function rows(){
- const list=all.filter(x=>sport==='All'||x.sport===sport);
- $('picks').tBodies[0].innerHTML=list.slice(0,shown).map(x=>`<tr><td>${esc(x.bet)}<small>${esc(x.matchup)} · ${esc(x.start)}</small>${receipt(x)}</td><td>${esc(x.sport)}</td><td>${esc(x.book)}</td><td class="r">${esc(x.price)}<small>${esc(x.units)}u</small></td><td class="r">${x.clv==null?'':esc(sgn(x.clv)+'%')}</td><td class="r"><span class="res ${esc(x.result)}">${esc(label[x.result]||x.result)}</span>${x.units_won==null?'':`<small>${esc(sgn(x.units_won))}u</small>`}</td></tr>`).join('');
- $('more').hidden=list.length<=shown;
-}
-function filters(){
- const ss=['All',...new Set(all.map(x=>x.sport))];
- $('filters').innerHTML=ss.map(s=>`<button type="button" id="f-${esc(s)}" aria-pressed="${s===sport}">${esc(s)}</button>`).join('');
-}
-$('filters').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;sport=b.textContent;shown=25;filters();rows()});
-$('more').addEventListener('click',()=>{shown+=50;rows()});
-
-function curve(data){
- const svg=$('curve');
- const draw=()=>{
-  const W=svg.clientWidth||600,H=240,L=44,R=12,T=14,B=26;
-  if(!data.length){svg.innerHTML='';return}
-  const hi=Math.max(1,...data),lo=Math.min(0,...data),y=v=>T+(hi-v)/(hi-lo)*(H-T-B),x=i=>L+i/(Math.max(1,data.length-1))*(W-L-R);
-  const ticks=[lo,0,hi].filter((v,i,a)=>a.indexOf(v)===i);
-  const path=data.map((v,i)=>(i?'L':'M')+x(i).toFixed(1)+' '+y(v).toFixed(1)).join('');
-  const area=path+`L${x(data.length-1)} ${y(0)}L${x(0)} ${y(0)}Z`;
-  svg.setAttribute('viewBox',`0 0 ${W} ${H}`);
-  svg.innerHTML=ticks.map(v=>`<line x1="${L}" x2="${W-R}" y1="${y(v)}" y2="${y(v)}" stroke="var(--line)" ${v===0?'stroke-width="2" stroke="var(--ink)"':''}/><text x="${L-8}" y="${y(v)+4}" text-anchor="end">${sgn(v)}%</text>`).join('')
-   +`<path d="${area}" fill="var(--sky)" opacity=".35"/><path d="${path}" fill="none" stroke="var(--sky)" stroke-width="3"/>`
-   +`<circle cx="${x(data.length-1)}" cy="${y(data.at(-1))}" r="6" fill="var(--org)"/>`
-   +`<text x="${L}" y="${H-6}">Pick 1</text><text x="${W-R}" y="${H-6}" text-anchor="end">Pick ${data.length}</text>`;
- };
- const ro=new ResizeObserver(draw);ro.observe(svg);draw();
-}
-
-function groups(gs){
- const m=Math.max(4,...gs.map(g=>Math.abs(g.clv)));
- const z=50;
- $('groups').innerHTML=gs.map(g=>{const w=Math.abs(g.clv)/m*50;return `<div class="row"><span>${esc(g.name)}<small>${esc(g.valued)} picks</small></span><span class="b"><i class="${g.clv<0?'neg':''}" style="left:${g.clv<0?z-w:z}%;width:${w}%"></i><span class="z" style="left:${z}%"></span></span><em>${esc(sgn(g.clv))}%</em></div>`}).join('');
-}
-
-function ticket(ps){
- const f=ps.find(x=>x.kind==='prop'&&x.clv>2&&x.result==='WIN'&&x.fair)||ps.find(x=>x.clv>0&&x.fair);
- if(!f)return;
- $('t-sport').textContent=`${f.sport} · ${f.kind==='prop'?'player prop':'game line'}`;
- $('t-bet').textContent=f.bet;$('t-book').textContent=f.book;$('t-price').textContent=f.price;
- $('t-fair').textContent=am(f.fair);$('t-clv').textContent=sgn(f.clv)+'%';
- $('t-bar').style.width=Math.min(100,f.edge/6*100)+'%';
- $('t-gap').textContent=`Paid ${f.edge}% more than it was worth.`;
- if(!f.close)return;
- const a=parseInt(f.price.replace('−','-'),10),pd=a>0?1+a/100:1+100/-a,top=Math.max(pd,f.fair,f.close);
- const bar=(n,d,o)=>`<div><span>${n}</span><span class="b${o?' o':''}" style="width:${((d-1)/(top-1)*100).toFixed(0)}%"></span><em>${esc(am(d).replace('-','−'))}</em></div>`;
- $('move').innerHTML=bar('We bet at',pd,1)+bar('Worth then',f.fair)+bar('Game time',f.close);
- $('m-cap').textContent=`${f.bet} (${f.sport}). By game time the line had moved our way: we got a number ${f.clv}% better than where it ended. Bar length is the payout per dollar.`;
-}
-
-// Once the verdict is in, the copy that was waiting for it changes too
-function decided(v){
- const out={PASS:'it passed','NOT PROVEN':'not proven',FAILED:'it failed'}[v.state]||v.state;
- const set=(id,s)=>{const e=$(id);if(e)e.textContent=s};
- set('f-nl',`picks graded so far (verdict: ${out})`);
- set('h-verdict',`So the pass mark was set in advance: after ${v.target} picks, the lines must have moved our way by more than luck can explain. The result: ${out}.`);
- set('e-title','Get the weekly scorecard in your inbox');
- set('e-text','One email a week: the record, the best price we got, the worst loss. Free. No promo codes, ever. Unsubscribe any time.');
-}
-
-function render(r){
- const s=r.summary,v=r.verdict,a=v.at||s;
- $('f-clv').textContent=sgn(s.clv)+'%';$('f-n').textContent=s.valued;$('f-wl').textContent=`${s.wins}–${s.losses}`;
- const st={'IN PROGRESS':'In progress','PASS':'Passed','NOT PROVEN':'Not proven','FAILED':'Failed'}[v.state]||v.state;
- $('v-state').textContent=`${st}: ${v.n} of ${v.target}`;
- $('v-bar').style.width=Math.min(100,v.n/v.target*100)+'%';
- $('v-text').textContent=`The line moved our way by ${sgn(a.clv)}% on average (give or take ${a.pm}). It moved our way on ${a.beat_close} of ${a.valued}. Record ${a.wins}–${a.losses}, ${sgn(a.units)}u on ${a.risked}u risked.`;
- $('r-title').textContent=v.state==='PASS'?'The lines moved our way, beyond luck: verdict passed'
-  :v.state==='FAILED'?'The lines moved against us: the rule failed'
-  :v.state==='NOT PROVEN'?'Not proven after the full test'
-  :s.clv-s.pm>0?'The lines are moving our way, with the verdict still to come'
-  :s.clv>0?'The lines are moving our way so far, but it\'s not proven yet':'The lines are moving against us so far';
- if(v.state!=='IN PROGRESS')decided(v);
- $('c-sub').textContent=`Running average across ${s.valued} graded picks. Above zero means the lines moved our way.`;
- const d=new Date(r.updated);$('updated').textContent='Updated '+d.toLocaleString([], {dateStyle:'medium',timeStyle:'short'});
- all=r.picks;filters();rows();curve(r.curve);groups(r.groups);ticket(all);
-}
-
-fetch('record.json',{cache:'no-store'}).then(x=>x.json()).then(render).catch(()=>{$('updated').textContent='The live record could not be loaded. Refresh to try again, or download every pick with the link above.'});
-addEventListener('claude:export',e=>e.detail.setRows('#picks',all.map(x=>({Pick:x.bet,Game:x.matchup,Start:x.start,Sport:x.sport,Book:x.book,Price:x.price,Units:x.units,'Line moved':x.clv==null?'':x.clv+'%',Result:x.result}))));
+ {name:'X',handle:'@tidbitsbets',url:'https://x.com/tidbitsbets',what:'Slip cards and daily homework on the big props'},];
+document.getElementById('socials').innerHTML=SOCIAL.map(s=>`<a href="${s.url}" rel="noopener"><b>${s.name} · ${s.handle}</b><span>${s.what}</span></a>`).join('');
 }
 </script>
 </body>
