@@ -184,9 +184,9 @@ footer p{max-width:none;margin:0 0 .6em}
   <h1>We don't sell locks. We find bad prices.</h1>
   <p class="lede">Free picks, only when BetMGM, FanDuel or DraftKings pays more than a bet is really worth. We check every price against the sharpest books in the world. Every pick is logged before the game, and every loss stays up.</p>
   <div class="figs">
-   <div class="fig key"><b id="f-clv">+2.2%</b><span>how far the line moved our way, on average</span></div>
-   <div class="fig"><b id="f-n">65</b><span>picks graded so far, of 150 for the verdict</span></div>
-   <div class="fig"><b id="f-wl">33–31</b><span>win–loss (too early to judge on this)</span></div>
+   <div class="fig key"><b id="f-clv">–</b><span>how far the line moved our way, on average</span></div>
+   <div class="fig"><b id="f-n">–</b><span id="f-nl">picks graded so far, of 150 for the verdict</span></div>
+   <div class="fig"><b id="f-wl">–</b><span>win–loss (too much luck to judge a system on)</span></div>
   </div>
   <div class="cta"><a class="btn main" href="#record">See every pick</a><a class="btn" href="#how">How the rule works</a></div>
  </div>
@@ -217,7 +217,7 @@ footer p{max-width:none;margin:0 0 .6em}
   <div>
    <h3>Why we care if the line moved our way, not just wins</h3>
    <p>A 50-50 bet can win five in a row by luck. The line at game time (the closing price) is the market's final, best-informed number. If the line keeps moving your way after you bet, profit follows over time. If it keeps moving against you, no hot streak lasts.</p>
-   <p style="margin:0">So the verdict is set in advance: after 150 picks, the lines must have moved our way by more than luck can explain. Until then, we call it unproven.</p>
+   <p style="margin:0" id="h-verdict">So the verdict is set in advance: after 150 picks, the lines must have moved our way by more than luck can explain. Until then, we call it unproven.</p>
   </div>
   <div>
    <div class="move" id="move" aria-label="How the market moved after a real pick">
@@ -233,13 +233,13 @@ footer p{max-width:none;margin:0 0 .6em}
 <section class="rec band" id="record"><div class="wrap">
  <div class="vhead">
   <div>
-   <h2 id="r-title">The lines are moving our way so far, but it's not proven yet</h2>
+   <h2 id="r-title">The record</h2>
    <p class="lede" style="margin:0">Every pick the system has made, straight from the ledger. Paper stakes, in units (1u = 1% of bankroll). Each pick's <b>receipt</b> links to the X post that announced it, so you can check it went out before the game. This site and our X account went live late afternoon on Dec 20, 2026. Picks on games before that were logged by our system before they started, but not posted publicly, so they have no receipt.</p>
   </div>
   <div class="verdict">
    <div class="state" id="v-state">In progress</div>
-   <div class="track"><i id="v-bar" style="width:43%"></i></div>
-   <p id="v-text">65 of 150 picks graded. To pass, the lines must move our way by more than luck can explain.</p>
+   <div class="track"><i id="v-bar" style="width:0"></i></div>
+   <p id="v-text">The verdict comes at 150 graded picks. To pass, the lines must move our way by more than luck can explain.</p>
   </div>
  </div>
  <div class="grid2">
@@ -262,7 +262,7 @@ footer p{max-width:none;margin:0 0 .6em}
 
 <section class="band" id="price-check"><div class="wrap" style="max-width:720px">
  <h2>Price Check: is your bet a good price?</h2>
- <p class="lede">Tuesday, Thursday and Saturday evenings, and all day on Christmas, we open Price Check on X.
+ <p class="lede">Tuesday, Thursday and Saturday evenings, we open Price Check on X.
  Reply to the post with an NBA prop you're thinking about: player, over or under, line and price.</p>
  <div class="ex" style="border:1px solid #1d3a5e;border-radius:14px;padding:16px 20px;margin:18px 0">
   <p style="margin:0 0 8px;opacity:.75">You: "Garland under 6.5 assists -106 on DraftKings"</p>
@@ -299,8 +299,8 @@ footer p{max-width:none;margin:0 0 .6em}
 
 <!-- newsletter -->
 <section class="band" id="email"><div class="wrap" style="max-width:720px">
- <h2>Get Verdict Day in your inbox</h2>
- <p class="lede">One email a week: the record, the best price we got, the worst loss. And the verdict the day it lands.
+ <h2 id="e-title">Get Verdict Day in your inbox</h2>
+ <p class="lede" id="e-text">One email a week: the record, the best price we got, the worst loss. And the verdict the day it lands.
  Free. No promo codes, ever. Unsubscribe any time.</p>
  <form action="https://buttondown.com/api/emails/embed-subscribe/tidbits" method="post" target="_blank"
   style="display:flex;gap:10px;flex-wrap:wrap;margin-top:18px">
@@ -405,6 +405,16 @@ function ticket(ps){
  $('m-cap').textContent=`${f.bet} (${f.sport}). By game time the line had moved our way: we got a number ${f.clv}% better than where it ended. Bar length is the payout per dollar.`;
 }
 
+// Once the verdict is in, the copy that was waiting for it changes too
+function decided(v){
+ const out={PASS:'it passed','NOT PROVEN':'not proven',FAILED:'it failed'}[v.state]||v.state;
+ const set=(id,s)=>{const e=$(id);if(e)e.textContent=s};
+ set('f-nl',`picks graded so far (verdict: ${out})`);
+ set('h-verdict',`So the pass mark was set in advance: after ${v.target} picks, the lines must have moved our way by more than luck can explain. The result: ${out}.`);
+ set('e-title','Get the weekly scorecard in your inbox');
+ set('e-text','One email a week: the record, the best price we got, the worst loss. Free. No promo codes, ever. Unsubscribe any time.');
+}
+
 function render(r){
  const s=r.summary,v=r.verdict,a=v.at||s;
  $('f-clv').textContent=sgn(s.clv)+'%';$('f-n').textContent=s.valued;$('f-wl').textContent=`${s.wins}–${s.losses}`;
@@ -417,12 +427,13 @@ function render(r){
   :v.state==='NOT PROVEN'?'Not proven after the full test'
   :s.clv-s.pm>0?'The lines are moving our way, with the verdict still to come'
   :s.clv>0?'The lines are moving our way so far, but it\'s not proven yet':'The lines are moving against us so far';
+ if(v.state!=='IN PROGRESS')decided(v);
  $('c-sub').textContent=`Running average across ${s.valued} graded picks. Above zero means the lines moved our way.`;
  const d=new Date(r.updated);$('updated').textContent='Updated '+d.toLocaleString([], {dateStyle:'medium',timeStyle:'short'});
  all=r.picks;filters();rows();curve(r.curve);groups(r.groups);ticket(all);
 }
 
-fetch('record.json',{cache:'no-store'}).then(x=>x.json()).then(render).catch(()=>{$('updated').textContent='The live record could not be loaded. Figures above are from Dec 19, 2026.'});
+fetch('record.json',{cache:'no-store'}).then(x=>x.json()).then(render).catch(()=>{$('updated').textContent='The live record could not be loaded. Refresh to try again, or download every pick with the link above.'});
 addEventListener('claude:export',e=>e.detail.setRows('#picks',all.map(x=>({Pick:x.bet,Game:x.matchup,Start:x.start,Sport:x.sport,Book:x.book,Price:x.price,Units:x.units,'Line moved':x.clv==null?'':x.clv+'%',Result:x.result}))));
 }
 </script>
