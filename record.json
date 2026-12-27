@@ -1,23 +1,23 @@
 {
- "updated": "2026-12-27T00:45+00:00",
+ "updated": "2026-12-27T01:05+00:00",
  "unit_pct": 1,
  "summary": {
   "picks": 154,
-  "valued": 144,
-  "clv": 1.2,
+  "valued": 145,
+  "clv": 1.3,
   "pm": 0.9,
-  "beat_close": 106,
+  "beat_close": 107,
   "wins": 78,
   "losses": 63,
   "pushes": 0,
   "units": 0.6,
   "risked": 81.5,
-  "clv_exact": 1.2486,
-  "pm_exact": 0.8689
+  "clv_exact": 1.2552,
+  "pm_exact": 0.8629
  },
  "verdict": {
   "state": "IN PROGRESS",
-  "n": 144,
+  "n": 145,
   "target": 150
  },
  "groups": [
@@ -54,17 +54,17 @@
   {
    "name": "NFL props",
    "picks": 20,
-   "valued": 16,
+   "valued": 17,
    "clv": 1.0,
-   "pm": 1.3,
-   "beat_close": 12,
+   "pm": 1.2,
+   "beat_close": 13,
    "wins": 11,
    "losses": 8,
    "pushes": 0,
    "units": 1.7,
    "risked": 9.3,
-   "clv_exact": 0.9563,
-   "pm_exact": 1.3087
+   "clv_exact": 1.0294,
+   "pm_exact": 1.238
   },
   {
    "name": "NBA games",
@@ -254,9 +254,10 @@
   1.21,
   1.28,
   1.28,
-  1.23,
+  1.28,
   1.24,
-  1.25
+  1.25,
+  1.26
  ],
  "picks": [
   {
@@ -360,14 +361,14 @@
    "book": "BetMGM",
    "price": "-115",
    "fair": 1.84,
-   "close": null,
+   "close": 1.83,
    "edge": 1.8,
    "sources": "BetOnline, Pinnacle",
    "units": 0.55,
    "start": "Dec 26, 8:00 PM ET",
    "start_utc": "2026-12-27T01:00:00+00:00",
    "picked_utc": "2026-12-26T22:00:03.630629+00:00",
-   "clv": null,
+   "clv": 2.2,
    "result": "OPEN",
    "units_won": null,
    "note": "",
