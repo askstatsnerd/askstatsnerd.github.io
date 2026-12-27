@@ -18,7 +18,7 @@
 <meta name="description" content="Free sports betting picks, only when BetMGM, FanDuel or DraftKings pays more than a bet is worth. Every pick logged before the game, every loss stays up.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;800;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bowlby+One&family=Outfit:wght@500;600;800;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;
 --bg:light-dark(#ffffff,#0b1726);--ink:light-dark(#10223a,#e8f1fa);--mute:light-dark(#4a5d75,#9fb3c8);
@@ -169,6 +169,16 @@ footer p{max-width:none;margin:0 0 .6em}
 }
 @media (max-width:600px){.figs{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.socials{grid-template-columns:minmax(0,1fr)}
  table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 12px;padding-inline-start:calc(8em + 12px);text-align:start}.stack td.r{text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}}
+/* slip cards: the new retro look, ahead of the full redesign */
+.slip{background:repeating-conic-gradient(from 0deg at 76% 55%,#5bbcec 0 9deg,#7accf2 9deg 18deg);color:#10223a;border-bottom:4px solid #10223a}
+.slip .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,400px);gap:clamp(28px,5vw,72px);align-items:center}
+.slip h1{font:400 clamp(34px,5.4vw,62px)/1.06 'Bowlby One',Impact,sans-serif;margin:0 0 18px;text-wrap:balance}
+.slip p{font-size:19px;font-weight:500;max-width:40ch}.slip .fine{font-size:15px;margin:20px 0 0}
+.slip .btn{background:#ff7a1a;color:#10223a;border:3px solid #10223a;border-radius:8px;box-shadow:4px 4px 0 #10223a}
+.slip .btn:focus-visible{outline-color:#10223a}
+.slip img{display:block;width:100%;height:auto;border-radius:14px}
+.hero h2{font-size:clamp(34px,5.2vw,54px)}
+@media (max-width:860px){.slip .wrap{grid-template-columns:minmax(0,1fr)}.slip img{max-width:400px}}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
@@ -179,9 +189,19 @@ footer p{max-width:none;margin:0 0 .6em}
  <div class="links"><a href="#how">How it works</a><a href="#record">Record</a><a href="#lab">The lab</a><a href="learn/">Learn</a><a href="#follow">Follow</a></div>
 </div></nav>
 
-<header class="hero band" id="top"><div class="wrap">
+<section class="slip band" id="top"><div class="wrap">
  <div>
-  <h1>We don't sell locks. We find bad prices.</h1>
+  <h1>Send your slip. We'll do the homework.</h1>
+  <p>Reply to us on X with your NBA or NFL player props before the game. You get a card with real stats for and against each leg. It's free, and we do as many as we can get to.</p>
+  <a class="btn" href="https://x.com/tidbitsbets" rel="noopener">Send a slip on X</a>
+  <p class="fine">Points, rebounds, assists, catches, and rushing or receiving yards for now. It's research, not a promise it hits.</p>
+ </div>
+ <a href="slip-card.png"><img src="slip-card.png" width="1080" height="1350" alt="Sample card from December 26 for a 3-leg parlay: Cooper Flagg over 29.5 points, Josh Giddey over 7.5 assists and Jordan Addison over 49.5 receiving yards, with stats for and against."></a>
+</div></section>
+
+<header class="hero band" id="picks"><div class="wrap">
+ <div>
+  <h2>We don't sell locks. We find bad prices.</h2>
   <p class="lede">Free picks, only when BetMGM, FanDuel or DraftKings pays more than a bet is really worth. We check every price against the sharpest books in the world. Every pick is logged before the game, and every loss stays up.</p>
   <div class="figs">
    <div class="fig key"><b id="f-clv">–</b><span>how far the line moved our way, on average</span></div>
