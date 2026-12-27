@@ -1,23 +1,23 @@
 {
- "updated": "2026-12-27T00:25+00:00",
+ "updated": "2026-12-27T00:45+00:00",
  "unit_pct": 1,
  "summary": {
   "picks": 154,
-  "valued": 143,
+  "valued": 144,
   "clv": 1.2,
   "pm": 0.9,
-  "beat_close": 105,
+  "beat_close": 106,
   "wins": 78,
-  "losses": 61,
+  "losses": 63,
   "pushes": 0,
-  "units": 1.5,
-  "risked": 80.7,
-  "clv_exact": 1.2427,
-  "pm_exact": 0.8749
+  "units": 0.6,
+  "risked": 81.5,
+  "clv_exact": 1.2486,
+  "pm_exact": 0.8689
  },
  "verdict": {
   "state": "IN PROGRESS",
-  "n": 143,
+  "n": 144,
   "target": 150
  },
  "groups": [
@@ -29,10 +29,10 @@
    "pm": 1.0,
    "beat_close": 62,
    "wins": 43,
-   "losses": 38,
+   "losses": 39,
    "pushes": 0,
-   "units": -1.1,
-   "risked": 46.2,
+   "units": -1.7,
+   "risked": 46.8,
    "clv_exact": 1.5314,
    "pm_exact": 0.9872
   },
@@ -59,10 +59,10 @@
    "pm": 1.3,
    "beat_close": 12,
    "wins": 11,
-   "losses": 7,
+   "losses": 8,
    "pushes": 0,
-   "units": 2.0,
-   "risked": 9.0,
+   "units": 1.7,
+   "risked": 9.3,
    "clv_exact": 0.9563,
    "pm_exact": 1.3087
   },
@@ -84,17 +84,17 @@
   {
    "name": "NCAAF games",
    "picks": 2,
-   "valued": 1,
-   "clv": 11.3,
-   "pm": 0.0,
-   "beat_close": 1,
+   "valued": 2,
+   "clv": 6.7,
+   "pm": 9.2,
+   "beat_close": 2,
    "wins": 0,
    "losses": 1,
    "pushes": 0,
    "units": -0.3,
    "risked": 0.3,
-   "clv_exact": 11.3,
-   "pm_exact": 0.0
+   "clv_exact": 6.7,
+   "pm_exact": 9.2
   },
   {
    "name": "NFL games",
@@ -255,7 +255,8 @@
   1.28,
   1.28,
   1.23,
-  1.24
+  1.24,
+  1.25
  ],
  "picks": [
   {
@@ -267,14 +268,14 @@
    "book": "FanDuel",
    "price": "-156",
    "fair": 1.62,
-   "close": null,
+   "close": 1.61,
    "edge": 1.1,
    "sources": "BetOnline, Pinnacle, the betting exchanges",
    "units": 0.45,
    "start": "Dec 26, 7:30 PM ET",
    "start_utc": "2026-12-27T00:30:00+00:00",
    "picked_utc": "2026-12-27T00:00:04.095979+00:00",
-   "clv": null,
+   "clv": 2.1,
    "result": "OPEN",
    "units_won": null,
    "note": "",
@@ -459,8 +460,8 @@
    "start_utc": "2026-12-26T22:10:00+00:00",
    "picked_utc": "2026-12-26T21:00:03.659811+00:00",
    "clv": 0.0,
-   "result": "OPEN",
-   "units_won": null,
+   "result": "LOSS",
+   "units_won": -0.55,
    "note": "Stats do NOT agree: we project 8.2 assists in 32 minutes (recent average 8.0 in 32), 55% to go over.\nInjuries: Utah Jazz: injury report not in yet. Indiana Pacers: injury report not in yet.",
    "post": "2136931332882133128",
    "posted_utc": "2026-12-26T21:05:06+00:00"
@@ -482,8 +483,8 @@
    "start_utc": "2026-12-26T21:30:00+00:00",
    "picked_utc": "2026-12-26T20:20:03.645360+00:00",
    "clv": 2.8,
-   "result": "OPEN",
-   "units_won": null,
+   "result": "LOSS",
+   "units_won": -0.3,
    "note": "",
    "post": "2136921268486041876",
    "posted_utc": "2026-12-26T20:25:07+00:00"
