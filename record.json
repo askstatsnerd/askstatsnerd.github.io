@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-26T23:45+00:00",
+ "updated": "2026-12-27T00:05+00:00",
  "unit_pct": 1,
  "summary": {
-  "picks": 153,
+  "picks": 154,
   "valued": 140,
   "clv": 1.2,
   "pm": 0.9,
@@ -82,6 +82,21 @@
    "pm_exact": 9.1569
   },
   {
+   "name": "NCAAF games",
+   "picks": 2,
+   "valued": 1,
+   "clv": 11.3,
+   "pm": 0.0,
+   "beat_close": 1,
+   "wins": 0,
+   "losses": 1,
+   "pushes": 0,
+   "units": -0.3,
+   "risked": 0.3,
+   "clv_exact": 11.3,
+   "pm_exact": 0.0
+  },
+  {
    "name": "NFL games",
    "picks": 2,
    "valued": 2,
@@ -95,21 +110,6 @@
    "risked": 0.5,
    "clv_exact": 1.05,
    "pm_exact": 8.3
-  },
-  {
-   "name": "NCAAF games",
-   "picks": 1,
-   "valued": 1,
-   "clv": 11.3,
-   "pm": 0.0,
-   "beat_close": 1,
-   "wins": 0,
-   "losses": 1,
-   "pushes": 0,
-   "units": -0.3,
-   "risked": 0.3,
-   "clv_exact": 11.3,
-   "pm_exact": 0.0
   }
  ],
  "curve": [
@@ -255,6 +255,27 @@
   1.17
  ],
  "picks": [
+  {
+   "id": "c4041",
+   "sport": "NCAAF",
+   "kind": "game",
+   "bet": "UCF Knights moneyline",
+   "matchup": "Minnesota Golden Gophers at UCF Knights",
+   "book": "FanDuel",
+   "price": "-156",
+   "fair": 1.62,
+   "close": null,
+   "edge": 1.1,
+   "sources": "BetOnline, Pinnacle, the betting exchanges",
+   "units": 0.45,
+   "start": "Dec 26, 7:30 PM ET",
+   "start_utc": "2026-12-27T00:30:00+00:00",
+   "picked_utc": "2026-12-27T00:00:04.095979+00:00",
+   "clv": null,
+   "result": "OPEN",
+   "units_won": null,
+   "note": ""
+  },
   {
    "id": "0e804",
    "sport": "NBA",
