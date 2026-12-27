@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T03:25+00:00",
+ "updated": "2026-12-27T03:45+00:00",
  "unit_pct": 1,
  "summary": {
   "picks": 154,
@@ -8,10 +8,10 @@
   "pm": 0.9,
   "beat_close": 109,
   "wins": 82,
-  "losses": 64,
+  "losses": 66,
   "pushes": 0,
-  "units": 1.7,
-  "risked": 84.0,
+  "units": 0.1,
+  "risked": 85.6,
   "clv_exact": 1.2571,
   "pm_exact": 0.8514
  },
@@ -29,10 +29,10 @@
    "pm": 1.0,
    "beat_close": 64,
    "wins": 47,
-   "losses": 40,
+   "losses": 42,
    "pushes": 0,
-   "units": -0.7,
-   "risked": 49.2,
+   "units": -2.2,
+   "risked": 50.9,
    "clv_exact": 1.5284,
    "pm_exact": 0.9653
   },
@@ -325,8 +325,8 @@
    "start_utc": "2026-12-27T01:10:00+00:00",
    "picked_utc": "2026-12-26T22:20:03.648967+00:00",
    "clv": 2.5,
-   "result": "OPEN",
-   "units_won": null,
+   "result": "LOSS",
+   "units_won": -0.85,
    "note": "Stats agree: we project 5.4 rebounds in 22 minutes (recent average 5.5 in 22), 68% to go under.\nInjuries: Chicago Bulls: Jalen Smith, Patrick Williams out. Detroit Pistons: injury report not in yet.",
    "post": "2136951468359876658",
    "posted_utc": "2026-12-26T22:25:07+00:00"
@@ -348,8 +348,8 @@
    "start_utc": "2026-12-27T01:10:00+00:00",
    "picked_utc": "2026-12-26T22:20:03.648967+00:00",
    "clv": 0.3,
-   "result": "OPEN",
-   "units_won": null,
+   "result": "LOSS",
+   "units_won": -0.75,
    "note": "Stats agree: we project 4.6 rebounds in 26 minutes (recent average 4.7 in 28), 67% to go under.\nInjuries: Chicago Bulls: Jalen Smith, Patrick Williams out. Detroit Pistons: injury report not in yet.",
    "post": "2136951468359876658",
    "posted_utc": "2026-12-26T22:25:07+00:00"
