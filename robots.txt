@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://askstatsnerd.github.io/sitemap.xml
+Sitemap: https://askstatsnerd.com/sitemap.xml
